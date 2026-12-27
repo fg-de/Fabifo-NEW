@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T11:31+00:00",
+  "updated": "2026-12-27T11:39+00:00",
   "ticker": {
     "dax": {
       "label": "DAX",
@@ -48,32 +48,30 @@
     },
     "brent": {
       "label": "Brent-Öl",
-      "value": 90.8,
+      "value": 87.9,
       "unit": "$",
-      "change_pct": 0.11,
+      "change_pct": -3.09,
       "history": [
-        86.2,
         89.7,
         90.0,
         90.6,
         93.9,
         90.7,
-        90.8
+        87.9
       ]
     },
     "gold": {
       "label": "Gold",
-      "value": 3646.7,
+      "value": 3651.5,
       "unit": "$",
-      "change_pct": 0.78,
+      "change_pct": 0.91,
       "history": [
-        3638.8,
         3734.6,
         3677.9,
         3635.9,
         3607.3,
         3618.6,
-        3646.7
+        3651.5
       ]
     },
     "eurusd": {
@@ -107,56 +105,72 @@
     }
   },
   "ticker_relevant": [
-    "dax",
-    "fed_rate",
-    "ecb_rate"
+    "brent"
   ],
   "hero": {
     "eyebrow": "TOP-MELDUNG",
-    "title": "Sorgen vor Militäreinsatz: US-Drohungen inmitten der Krise in Kuba",
-    "text": "Kommt es zu einem Militärschlag gegen Kuba? Präsident Trump deutete dies wiederholt an. Nun wurde vor der Küste ein Schiff der US-Marine gesichtet - das nährt Spekulationen. Die Menschen in Kuba haben aber andere Sorgen. Von A.Demmer und F. Grieger.",
-    "link": "https://www.tagesschau.de/ausland/amerika/kuba-usa-kriegsschiff-100.html"
+    "title": "Silvester: Ärztepräsident dringt auf Böllerverbote auf Landesebene",
+    "text": "Bundesweit gibt es wohl vorerst kein Böllerverbot zu Silvester. Unter anderem die Bundesärztekammer fordert deswegen, dass Bundesländer eigene Verbote erlassen können sollen. Dafür bräuchte es eine Änderung im Sprengstoffrecht.",
+    "link": "https://www.tagesschau.de/inland/boellerverbot-bundesaerztekammer-100.html"
   },
   "columns": {
     "de": [
       {
         "source": "Tagesschau",
-        "title": "Sorgen vor Militäreinsatz: US-Drohungen inmitten der Krise in Kuba",
-        "text": "Kommt es zu einem Militärschlag gegen Kuba? Präsident Trump deutete dies wiederholt an. Nun wurde vor der Küste ein Schiff der US-Marine gesichtet - das nährt Spekulationen. Die Menschen in Kuba haben aber andere Sorgen. Von A.Demmer und F. Grieger.",
-        "link": "https://www.tagesschau.de/ausland/amerika/kuba-usa-kriegsschiff-100.html"
+        "title": "Silvester: Ärztepräsident dringt auf Böllerverbote auf Landesebene",
+        "text": "Bundesweit gibt es wohl vorerst kein Böllerverbot zu Silvester. Unter anderem die Bundesärztekammer fordert deswegen, dass Bundesländer eigene Verbote erlassen können sollen. Dafür bräuchte es eine Änderung im Sprengstoffrecht.",
+        "link": "https://www.tagesschau.de/inland/boellerverbot-bundesaerztekammer-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Bad Saarow in Brandenburg: Mann durch Schüsse in Therme verletzt",
-        "text": "In der Therme im brandenburgischen Bad Saarow in Brandenburg ist am Freitagabend ein 25-jähriger Mann aus Berlin durch mehrere Schüsse schwer verletzt worden. Mehrere Männer sollen demnach in Bademänteln vom Tatort geflüchtet sein. Die Fahndung läuft.",
-        "link": "https://www.tagesschau.de/inland/regional/brandenburg/therme-bad-saarow-schuesse-100.html"
+        "title": "Krankenkassen halten Garantie für Facharzttermine für unzureichend",
+        "text": "Gesundheitsminister Linnemann will, dass Kassenpatienten schneller an Facharzttermine kommen - in dringenden Fällen innerhalb von sieben Werktagen. Dem Spitzenverband der gesetzlichen Krankenkassen reicht das nicht: Er macht neue Vorschläge.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/facharzt-termin-debatte-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Mindestens 17 Tote durch Erdrutsche nach Starkregen in Ecuador",
-        "text": "In Ecuador haben starke Regenfälle zu mehreren Erdrutschen geführt. Dabei sind nach offiziellen Angaben mindestens 17 Menschen gestorben. Mehrere südamerikanische Länder leiden an den Folgen von El Niño.",
-        "link": "https://www.tagesschau.de/ausland/amerika/ecuador-el-nino-104.html"
+        "title": "Spekulationen über Militäreinsatz: US-Luftwaffe verlegt Tankflugzeuge nahe Kuba",
+        "text": "Tankflugzeuge, ein Kriegsschiff und Drohungen - die US-Regierung erhöht den Druck auf Kuba. Planen die USA einen Angriff? Von den US-Demokraten kommen warnende Worte in Richtung des US-Präsidenten. Kubas Regierung gibt sich entschlossen.",
+        "link": "https://www.tagesschau.de/ausland/amerika/kuba-usa-angriff-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Viele Tote bei Gefechten mit Boko Haram im Tschad",
-        "text": "Bei einem Angriff der islamistischen Miliz Boko Haram im Tschad sind nach Militärangaben 56 Soldaten getötet worden. Bei den folgenden Gefechten nahe der Grenze zum Niger seien auch viele Mitglieder der Miliz getötet worden.",
-        "link": "https://www.tagesschau.de/ausland/afrika/boko-haram-tschad-102.html"
+        "title": "Bessere Versorgung bei Endometriose: Saarland möchte Modellregion werden",
+        "text": "Endometriose verursacht bei vielen Frauen chronische Schmerzen und viele weitere Symptome. Das Saarland möchte zur Modellregion für eine bessere Versorgung werden. Was hat sich bereits geändert - und was sagen die Betroffenen? Von R. Wehrmann.",
+        "link": "https://www.tagesschau.de/inland/gesellschaft/endometriose-pilotregion-saarland-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Fracking-Boom wird zum Risiko für Argentiniens Umwelt",
-        "text": "Argentinien setzt zunehmend auf den Export von Flüssiggas, gewonnen durch Fracking. Auch Deutschland soll bald zu den Abnehmern zählen. Doch der Sandabbau gefährdet Naturschutzgebiete. Es regt sich Protest. Von Kai Laufen.",
-        "link": "https://www.tagesschau.de/ausland/amerika/argentinien-umwelt-fracking-lng-100.html"
+        "title": "Serbien wählt nach dem Rücktritt von Vucic einen neuen Präsidenten",
+        "text": "Nach dem Wahlsieg der Studentischen Liste stehen die Zeichen in Serbien auf Reform. Heute wählt das Land nun den Vucic-Nachfolger. Auch hier ist der Kandidat der Studentischen Liste klarer Favorit. Von Oliver Soos.",
+        "link": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Edle Tropfen aus Fernost: Japans Winzer wollen klimaresistente Weine produzieren",
-        "text": "Ramen, Sushi, Matcha: Japanische Ess- und Trinkkultur ist weltweit verbreitet. Nun versuchen sich Winzer in dem ostasiatischen Land mit Wein aus besonders klimaresistenten Trauben. Von Thorsten Iffland.",
-        "link": "https://www.tagesschau.de/wirtschaft/unternehmen/japanischer-wein-export-100.html"
+        "title": "El Niño sorgt in Südamerika für Hitzewellen und Überschwemmungen",
+        "text": "Die einen suchen Abkühlung im Wasser, die anderen fliehen vor den Fluten. In mehreren südamerikanischen Ländern sorgt Extremwetter für Hitze und Überschwemmungen. Das Klimaphänomen El Niño hat in diesem Jahr besonders heftige Auswirkungen.",
+        "link": "https://www.tagesschau.de/ausland/amerika/suedamerika-el-nino-100.html"
       }
     ],
     "intl": [
+      {
+        "source": "Tagesschau",
+        "title": "Hisbollah bestätigt Tod eines Kommandeurs durch Israel",
+        "text": "Die Hisbollah-Miliz hat den Tod ihres Generalstabschefs Abu Issa bestätigt. Er sei bei einem israelischen Angriff getötet worden. Es war der erste Angriff Israels seit Monaten - und der erste unter der Führung des neuen Premiers Eisenkot.",
+        "link": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Erneut Proteste gegen Regierung in Israel",
+        "text": "Am dritten Samstag in Folge sind in Israel Regierungsgegner auf die Straße gegangen, wieder gab es Ausschreitungen und Auseinandersetzungen mit der Polizei. Ex-Premier Netanjahu hatte zuvor erneut zu den Protesten aufgerufen.",
+        "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Israel: Erneut Proteste gegen Eisenkots Regierung erwartet",
+        "text": "In Israel sind am Abend wieder Proteste gegen die Regierung von Premier Eisenkot geplant. In Tel Aviv wurden die Einsatzkräfte verstärkt. Ehemalige Parlamentarier kritisieren eine \"rassistische Hetzkampagne\" und warnen vor einem Bürgerkrieg.",
+        "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-regierung-108.html"
+      },
       {
         "source": "Tagesschau",
         "title": "Künstliche Intelligenz: Wildberger warnt vor Abhängigkeit von USA und China",
@@ -174,24 +188,6 @@
         "title": "Nach Ende der Waffenruhe: Russland greift erneut Kiew mit Raketen an",
         "text": "Kurz nach dem Ende der Waffenruhe in der Ukraine hat Russland erneut angegriffen. In Kiew starb mindestens ein Mensch, weitere wurden verletzt. Zuvor hatte es zumindest für einige Regionen ein Fest ohne Angriffe gegeben.",
         "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-nach-waffenruhe-100.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "Weihnachts-Waffenruhe im Ukraine-Krieg offiziell zu Ende",
-        "text": "Im Krieg gegen die Ukraine ist die befristete Weihnachts-Waffenruhe am Abend ausgelaufen. Die Feuerpause brachte dem Hinterland der Ukraine weitgehende Ruhe. Viele erlebten ein Weihnachtsfest ohne Angst vor Luftangriffen.",
-        "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-104.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "Finnland: \"Höchstwahrscheinlich\" Rakete aus Russland abgeschossen",
-        "text": "Am Mittwoch wurde ein Flugobjekt über Finnland abgeschossen. Präsident Stubb gab nun Details bekannt: Es handele sich \"höchstwahrscheinlich\" um eine russische, mit Sprengstoff bestückte Rakete. Der russische Botschafter wurde einbestellt.",
-        "link": "https://www.tagesschau.de/ausland/europa/finnland-russische-rakete-100.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "Ukraine meldet Tote und Verletzte trotz Waffenruhe",
-        "text": "Noch gilt die Waffenruhe zwischen Russland und der Ukraine für einige Stunden. Doch beide Kriegsparteien berichteten seit Beginn von Hunderten Verstößen gegen die Feuerpause. Aus der Ukraine werden auch Tote und Verletzte gemeldet.",
-        "link": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-verstoesse-tote-verletzte-100.html"
       }
     ],
     "eu": [
@@ -244,6 +240,12 @@
   "independent": [
     {
       "source": "netzpolitik.org",
+      "title": "Breakpoint: Zukunft ist ein Verb",
+      "text": "Wohin geht die Zukunft und wer bestimmt das?    –   Gemeinfrei-ähnlich freigegeben durch unsplash.com: Javier Allegue Barros2026 war das Jahr des Tech-Doomerismus. Doch die Zukunft liegt in unserer Hand und unsere eigene Freiheit will von uns erkämpft werden. Eine Ermutigung.",
+      "link": "https://netzpolitik.org/2026/breakpoint-zukunft-ist-ein-verb/"
+    },
+    {
+      "source": "netzpolitik.org",
       "title": "KW 52: Die Woche, in der uns Optimismus angesteckt hat",
       "text": "–   : Fraktal, generiert mit MandelBrowser von Tomasz ŚmigielskiDie 52. Kalenderwoche geht zu Ende. Wir haben 16 neue Texte mit insgesamt 169.961 Zeichen veröffentlicht. Willkommen zum netzpolitischen Wochenrückblick.",
       "link": "https://netzpolitik.org/2026/kw-52-die-woche-in-der-uns-optimismus-angesteckt-hat/"
@@ -271,12 +273,6 @@
       "title": "Netzpolitischer Jahresrückblick: Was uns 2026 umgetrieben hat – und worauf wir 2027 unseren Blick richten",
       "text": "–   Gemeinfrei-ähnlich freigegeben durch unsplash.com: Sterne: Annie Spratt | Baum: Alain Gehri | Gesichter: Darja PreussEin ereignisreiches Jahr neigt sich dem Ende zu. Was hat die Redakteur*innen 2026 umgetrieben, begeistert, bewegt – und frustriert? Und mit welchen Erwartungen",
       "link": "https://netzpolitik.org/2026/was-uns-2026-umgetrieben-hat-und-worauf-wir-2027-unseren-blick-richten/"
-    },
-    {
-      "source": "netzpolitik.org",
-      "title": "„Grenzpartnerschaft“: Innenminister Dobrindt verhandelt mit den USA über Zugriff auf deutsche Polizeidaten",
-      "text": "Bundesinnenminister Alexander Dobrindt will jetzt Einzelheiten mit den USA verhandeln. (Archivbild)    –   Alle Rechte vorbehalten: IMAGO / Jens SchickeDie EU-Kommission hat mit den USA eine „Grenzpartnerschaft“ vereinbart. Für diese Abfrage persönlicher und biometrischer Daten b",
-      "link": "https://netzpolitik.org/2026/grenzpartnerschaft-innenminister-dobrindt-verhandelt-mit-den-usa-ueber-zugriff-auf-deutsche-polizeidaten/"
     }
   ]
 }

@@ -1,0 +1,278 @@
+{
+  "updated": "2026-12-27T11:39+00:00",
+  "ticker": {
+    "dax": {
+      "label": "DAX",
+      "value": 26305.6,
+      "unit": "Pkt.",
+      "change_pct": 1.41,
+      "history": [
+        25141.8,
+        24823.4,
+        25175.5,
+        25464.9,
+        25787.0,
+        25939.9,
+        26305.6
+      ]
+    },
+    "nasdaq100": {
+      "label": "Nasdaq 100",
+      "value": 28003.5,
+      "unit": "Pkt.",
+      "change_pct": 0.5,
+      "history": [
+        26252.7,
+        27406.3,
+        27826.8,
+        27897.9,
+        27528.3,
+        27865.0,
+        28003.5
+      ]
+    },
+    "sp500": {
+      "label": "S&P 500",
+      "value": 7430.9,
+      "unit": "Pkt.",
+      "change_pct": 0.71,
+      "history": [
+        6974.1,
+        7196.6,
+        7301.3,
+        7349.2,
+        7318.1,
+        7378.4,
+        7430.9
+      ]
+    },
+    "brent": {
+      "label": "Brent-Öl",
+      "value": 87.9,
+      "unit": "$",
+      "change_pct": -3.09,
+      "history": [
+        89.7,
+        90.0,
+        90.6,
+        93.9,
+        90.7,
+        87.9
+      ]
+    },
+    "gold": {
+      "label": "Gold",
+      "value": 3651.5,
+      "unit": "$",
+      "change_pct": 0.91,
+      "history": [
+        3734.6,
+        3677.9,
+        3635.9,
+        3607.3,
+        3618.6,
+        3651.5
+      ]
+    },
+    "eurusd": {
+      "label": "EUR/USD",
+      "value": 1.0675,
+      "unit": "",
+      "change_pct": -0.26,
+      "history": [
+        1.076,
+        1.0672,
+        1.0731,
+        1.0681,
+        1.0707,
+        1.0703,
+        1.0675
+      ]
+    },
+    "fed_rate": {
+      "label": "Fed-Leitzins",
+      "value": "3,50–3,75",
+      "unit": "%",
+      "change_pct": 0,
+      "history": null
+    },
+    "ecb_rate": {
+      "label": "EZB-Leitzins",
+      "value": "2,40",
+      "unit": "%",
+      "change_pct": 0,
+      "history": null
+    }
+  },
+  "ticker_relevant": [
+    "brent"
+  ],
+  "hero": {
+    "eyebrow": "TOP-MELDUNG",
+    "title": "Silvester: Ärztepräsident dringt auf Böllerverbote auf Landesebene",
+    "text": "Bundesweit gibt es wohl vorerst kein Böllerverbot zu Silvester. Unter anderem die Bundesärztekammer fordert deswegen, dass Bundesländer eigene Verbote erlassen können sollen. Dafür bräuchte es eine Änderung im Sprengstoffrecht.",
+    "link": "https://www.tagesschau.de/inland/boellerverbot-bundesaerztekammer-100.html"
+  },
+  "columns": {
+    "de": [
+      {
+        "source": "Tagesschau",
+        "title": "Silvester: Ärztepräsident dringt auf Böllerverbote auf Landesebene",
+        "text": "Bundesweit gibt es wohl vorerst kein Böllerverbot zu Silvester. Unter anderem die Bundesärztekammer fordert deswegen, dass Bundesländer eigene Verbote erlassen können sollen. Dafür bräuchte es eine Änderung im Sprengstoffrecht.",
+        "link": "https://www.tagesschau.de/inland/boellerverbot-bundesaerztekammer-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Krankenkassen halten Garantie für Facharzttermine für unzureichend",
+        "text": "Gesundheitsminister Linnemann will, dass Kassenpatienten schneller an Facharzttermine kommen - in dringenden Fällen innerhalb von sieben Werktagen. Dem Spitzenverband der gesetzlichen Krankenkassen reicht das nicht: Er macht neue Vorschläge.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/facharzt-termin-debatte-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Spekulationen über Militäreinsatz: US-Luftwaffe verlegt Tankflugzeuge nahe Kuba",
+        "text": "Tankflugzeuge, ein Kriegsschiff und Drohungen - die US-Regierung erhöht den Druck auf Kuba. Planen die USA einen Angriff? Von den US-Demokraten kommen warnende Worte in Richtung des US-Präsidenten. Kubas Regierung gibt sich entschlossen.",
+        "link": "https://www.tagesschau.de/ausland/amerika/kuba-usa-angriff-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Bessere Versorgung bei Endometriose: Saarland möchte Modellregion werden",
+        "text": "Endometriose verursacht bei vielen Frauen chronische Schmerzen und viele weitere Symptome. Das Saarland möchte zur Modellregion für eine bessere Versorgung werden. Was hat sich bereits geändert - und was sagen die Betroffenen? Von R. Wehrmann.",
+        "link": "https://www.tagesschau.de/inland/gesellschaft/endometriose-pilotregion-saarland-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Serbien wählt nach dem Rücktritt von Vucic einen neuen Präsidenten",
+        "text": "Nach dem Wahlsieg der Studentischen Liste stehen die Zeichen in Serbien auf Reform. Heute wählt das Land nun den Vucic-Nachfolger. Auch hier ist der Kandidat der Studentischen Liste klarer Favorit. Von Oliver Soos.",
+        "link": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "El Niño sorgt in Südamerika für Hitzewellen und Überschwemmungen",
+        "text": "Die einen suchen Abkühlung im Wasser, die anderen fliehen vor den Fluten. In mehreren südamerikanischen Ländern sorgt Extremwetter für Hitze und Überschwemmungen. Das Klimaphänomen El Niño hat in diesem Jahr besonders heftige Auswirkungen.",
+        "link": "https://www.tagesschau.de/ausland/amerika/suedamerika-el-nino-100.html"
+      }
+    ],
+    "intl": [
+      {
+        "source": "Tagesschau",
+        "title": "Hisbollah bestätigt Tod eines Kommandeurs durch Israel",
+        "text": "Die Hisbollah-Miliz hat den Tod ihres Generalstabschefs Abu Issa bestätigt. Er sei bei einem israelischen Angriff getötet worden. Es war der erste Angriff Israels seit Monaten - und der erste unter der Führung des neuen Premiers Eisenkot.",
+        "link": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Erneut Proteste gegen Regierung in Israel",
+        "text": "Am dritten Samstag in Folge sind in Israel Regierungsgegner auf die Straße gegangen, wieder gab es Ausschreitungen und Auseinandersetzungen mit der Polizei. Ex-Premier Netanjahu hatte zuvor erneut zu den Protesten aufgerufen.",
+        "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Israel: Erneut Proteste gegen Eisenkots Regierung erwartet",
+        "text": "In Israel sind am Abend wieder Proteste gegen die Regierung von Premier Eisenkot geplant. In Tel Aviv wurden die Einsatzkräfte verstärkt. Ehemalige Parlamentarier kritisieren eine \"rassistische Hetzkampagne\" und warnen vor einem Bürgerkrieg.",
+        "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-regierung-108.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Künstliche Intelligenz: Wildberger warnt vor Abhängigkeit von USA und China",
+        "text": "Bei KI-Entwicklung legen die USA und China ein hohes Tempo vor. Digitalminister Wildberger warnte aber davor, durch zu viel Regulierung die Entwicklung in Europa auszubremsen. Dann verliere man den Anschluss - und gefährde Jobs.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/wildberger-ki-regulierung-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Finnland meldet Luftraumverletzung durch Russland",
+        "text": "Erst vor zwei Tagen hat die finnische Luftwaffe offenbar einen russischen Marschflugkörper abgeschossen. Nun drang ein russisches Flugzeug in den Luftraum des NATO-Staates ein. Der Vorfall werde untersucht, erklärte das Außenministerium.",
+        "link": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Nach Ende der Waffenruhe: Russland greift erneut Kiew mit Raketen an",
+        "text": "Kurz nach dem Ende der Waffenruhe in der Ukraine hat Russland erneut angegriffen. In Kiew starb mindestens ein Mensch, weitere wurden verletzt. Zuvor hatte es zumindest für einige Regionen ein Fest ohne Angriffe gegeben.",
+        "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-nach-waffenruhe-100.html"
+      }
+    ],
+    "eu": [
+      {
+        "source": "EU-Kommission",
+        "title": "Statement by President von der Leyen on the violation of the Finnish airspace",
+        "text": "European Commission Statement Brussels, 25 Dec 2026 On Christmas Day, we receive worrying confirmation of yet another violation of European airspace.\nThis time, by a missile charged with explosives, very likely from Russia, flying over Finnish territory.",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Statement by the President of the European Commission, the President of the European Council, the President of France, the Chancellor of Germany, the President of the Council of Ministers of Italy, and the Prime Ministers of Poland and the United Kingdom",
+        "text": "European Commission Statement Brussels, 24 Dec 2026 We welcome the holiday ceasefires in Ukraine announced by President Trump from December 24th through December 26th, from December 31st through January 2nd and f...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2925"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Tägliche Nachrichten 23 / 12 / 2026",
+        "text": "European Commission Nachrichten des Tages Brussels, 23 Dec 2026 Kommission zahlt im Rahmen von NextGenerationEU mehr als 38 Mrd. EUR an Bulgarien, Kroatien, Griechenland, Ungarn, die Niederlande und Polen *Die Europäische Ko...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/mex_26_2921"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Kommission zahlt im Rahmen von NextGenerationEU* mehr als 38 Mrd. EUR an Bulgarien, Kroatien, Griechenland, Ungarn, die Niederlande und Polen aus",
+        "text": "European Commission Pressemitteilung Brussels, 23 Dec 2026 Die Europäische Kommission hat heute mehr als 38 Mrd. EUR an Bulgarien, Kroatien, Griechenland, Ungarn, die Niederlande und Polen ausgezahlt, um wichtige Investitionen und Reformen zu unterstützen, die in ihren nationalen",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2920"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Factsheet: Europe chooses science - 2026 in review",
+        "text": "European Commission Factsheet Brussels, 23 Dec 2026   Factsheet: Europe chooses science - 2026 in review Factsheet: Europe chooses science - 2026 in review",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2919"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Factsheet: A strong Europe in a volatile world",
+        "text": "European Commission Factsheet Brussels, 23 Dec 2026   Factsheet: A strong Europe in a volatile world Factsheet: A strong Europe in a volatile world",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2918"
+      }
+    ],
+    "markt": [
+      {
+        "source": "Tagesschau",
+        "title": "Wirtschaftsweise Schnitzer erwartet kräftigen Anstieg bei Spritpreisen",
+        "text": "Der Spritpreisdeckel löst im kommenden Jahr \"Tankrabatt\" und 12-Uhr-Regel ab. Ob das den gewünschten Effekt hat, stellt die Wirtschaftsweise Schnitzer infrage.",
+        "link": "https://www.tagesschau.de/wirtschaft/wirtschaftsweise-schnitzer-spritpreise-100.html"
+      }
+    ]
+  },
+  "independent": [
+    {
+      "source": "netzpolitik.org",
+      "title": "Breakpoint: Zukunft ist ein Verb",
+      "text": "Wohin geht die Zukunft und wer bestimmt das?    –   Gemeinfrei-ähnlich freigegeben durch unsplash.com: Javier Allegue Barros2026 war das Jahr des Tech-Doomerismus. Doch die Zukunft liegt in unserer Hand und unsere eigene Freiheit will von uns erkämpft werden. Eine Ermutigung.",
+      "link": "https://netzpolitik.org/2026/breakpoint-zukunft-ist-ein-verb/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "KW 52: Die Woche, in der uns Optimismus angesteckt hat",
+      "text": "–   : Fraktal, generiert mit MandelBrowser von Tomasz ŚmigielskiDie 52. Kalenderwoche geht zu Ende. Wir haben 16 neue Texte mit insgesamt 169.961 Zeichen veröffentlicht. Willkommen zum netzpolitischen Wochenrückblick.",
+      "link": "https://netzpolitik.org/2026/kw-52-die-woche-in-der-uns-optimismus-angesteckt-hat/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Widerstand gegen Überwachung: Zwei Leben für Grundrechte",
+      "text": "Proteste für Datenschutz wie im Jahr 1987 erscheinen heute weit weg.    –   Alle Rechte vorbehalten: IMAGO / teamworkChrista Wiese und Udo Kauß waren schon beim Protest gegen die Volkszählung in den 80er Jahren dabei – und sie kämpfen noch heute für Datenschutz. Weil der für sie ",
+      "link": "https://netzpolitik.org/2026/widerstand-gegen-ueberwachung-zwei-leben-fuer-grundrechte/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Interview mit Michel Küppers: „Hinter der Forderung nach Bürokratieabbau stehen Verteilungskonflikte“",
+      "text": "Die Bürokratie hindert uns am Vorankommen, heißt es oft. Aber stimmt das?    –   CC-BY 4.0: https://betterimagesofai.orgWeniger Verwaltung ist gut für die Staatskasse, die Wirtschaft und die Bürger:innen? Der Jurist Michel Küppers misstraut diesem politischen Gemeinplatz. Im Gesp",
+      "link": "https://netzpolitik.org/2026/interview-hinter-der-forderung-nach-buerokratieabbau-stehen-verteilungskonflikte/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Im Livestream oder vor Ort: 17 spannende Vorträge auf dem Chaos Communication Congress",
+      "text": "Szene vom 37C3.    –   CC-BY-NC 2.0: Karol Roller, Bearbeitung: netzpolitik.orgStudierende stürzen einen Autokraten, Aktivist*innen entlarven einen Spitzel und Betriebsräte bekämpfen KI. Wer nicht zu den Vor-Ort-Besucher*innen gehört, kann viele Vorträge von Europas größtem Hacke",
+      "link": "https://netzpolitik.org/2026/im-livestream-oder-vor-ort-17-spannende-vortraege-auf-dem-chaos-communication-congress/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Netzpolitischer Jahresrückblick: Was uns 2026 umgetrieben hat – und worauf wir 2027 unseren Blick richten",
+      "text": "–   Gemeinfrei-ähnlich freigegeben durch unsplash.com: Sterne: Annie Spratt | Baum: Alain Gehri | Gesichter: Darja PreussEin ereignisreiches Jahr neigt sich dem Ende zu. Was hat die Redakteur*innen 2026 umgetrieben, begeistert, bewegt – und frustriert? Und mit welchen Erwartungen",
+      "link": "https://netzpolitik.org/2026/was-uns-2026-umgetrieben-hat-und-worauf-wir-2027-unseren-blick-richten/"
+    }
+  ]
+}
