@@ -1,0 +1,291 @@
+{
+  "updated": "2026-12-28T14:00+00:00",
+  "ticker": {
+    "dax": {
+      "label": "DAX",
+      "value": 26377.8,
+      "unit": "Pkt.",
+      "change_pct": 0.27,
+      "history": [
+        24823.4,
+        25175.5,
+        25464.9,
+        25787.0,
+        25939.9,
+        26305.6,
+        26377.8
+      ]
+    },
+    "nasdaq100": {
+      "label": "Nasdaq 100",
+      "value": 28003.5,
+      "unit": "Pkt.",
+      "change_pct": 0.5,
+      "history": [
+        26252.7,
+        27406.3,
+        27826.8,
+        27897.9,
+        27528.3,
+        27865.0,
+        28003.5
+      ]
+    },
+    "sp500": {
+      "label": "S&P 500",
+      "value": 7430.9,
+      "unit": "Pkt.",
+      "change_pct": 0.71,
+      "history": [
+        6974.1,
+        7196.6,
+        7301.3,
+        7349.2,
+        7318.1,
+        7378.4,
+        7430.9
+      ]
+    },
+    "brent": {
+      "label": "Brent-Öl",
+      "value": 88.8,
+      "unit": "$",
+      "change_pct": -2.2,
+      "history": [
+        90.0,
+        90.6,
+        93.9,
+        90.7,
+        90.8,
+        88.8
+      ]
+    },
+    "gold": {
+      "label": "Gold",
+      "value": 3600.7,
+      "unit": "$",
+      "change_pct": -1.26,
+      "history": [
+        3677.9,
+        3635.9,
+        3607.3,
+        3618.6,
+        3646.7,
+        3600.7
+      ]
+    },
+    "eurusd": {
+      "label": "EUR/USD",
+      "value": 1.0676,
+      "unit": "",
+      "change_pct": 0.01,
+      "history": [
+        1.0672,
+        1.0731,
+        1.0681,
+        1.0707,
+        1.0703,
+        1.0675,
+        1.0676
+      ]
+    },
+    "fed_rate": {
+      "label": "Fed-Leitzins",
+      "value": "3,50–3,75",
+      "unit": "%",
+      "change_pct": 0,
+      "history": null
+    },
+    "ecb_rate": {
+      "label": "EZB-Leitzins",
+      "value": "2,40",
+      "unit": "%",
+      "change_pct": 0,
+      "history": null
+    }
+  },
+  "ticker_relevant": [
+    "dax",
+    "brent"
+  ],
+  "hero": {
+    "eyebrow": "TOP-MELDUNG",
+    "title": "Bundesregierung bezweifelt Einhaltung des Völkerrechts",
+    "text": "Die Bundesregierung sieht im Angriff der US-Streitkräfte auf Kuba einen möglichen Völkerrechtsverstoß. Sie verweist unter anderem auf das in der UN-Charta verankerte Gewaltverbot. Deutliche Kritik kommt vom Vizekanzler.",
+    "link": "https://www.tagesschau.de/ausland/amerika/us-angriff-kuba-reaktionen-100.html"
+  },
+  "columns": {
+    "de": [
+      {
+        "source": "Tagesschau",
+        "title": "Bundesregierung bezweifelt Einhaltung des Völkerrechts",
+        "text": "Die Bundesregierung sieht im Angriff der US-Streitkräfte auf Kuba einen möglichen Völkerrechtsverstoß. Sie verweist unter anderem auf das in der UN-Charta verankerte Gewaltverbot. Deutliche Kritik kommt vom Vizekanzler.",
+        "link": "https://www.tagesschau.de/ausland/amerika/us-angriff-kuba-reaktionen-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Was der US-Angriff auf Kuba für die Finanzmärkte bedeutet",
+        "text": "Der US-Angriff auf Kuba verschärft die geopolitische Lage. Während der DAX recht robust bleibt, geraten Kryptowährungen unter Druck. Was bedeutet die Eskalation für die Finanzmärkte? Von Michelle Goddemeier.",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/us-angriff-kuba-maerkte-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Was ist beim Böllern erlaubt - und was nicht?",
+        "text": "Morgen startet der Verkauf von Pyrotechnik für den Privatgebrauch. Welches Feuerwerk erlaubt ist, wo es verboten ist, und was passiert, wenn etwas schiefgeht: ein Überblick. Von Nikolai Vack.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/boellern-feuerwerk-silvester-was-ist-erlaubt-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Fragen und Antworten zur Lage in Kuba",
+        "text": "Eine massive Wirtschaftskrise, Versorgungs- und Energieprobleme sowie der Verlust von wichtigen Verbündeten - auch vor dem US-Angriff befand sich Kuba in einer äußerst schwierigen Lange. Die wichtigsten Fragen und Antworten.",
+        "link": "https://www.tagesschau.de/ausland/amerika/hintergrund-kuba-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "BA-Chefin Nahles: Arbeitsmarkt bleibt 2027 angespannt",
+        "text": "Der Arbeitsmarkt bleibt wohl auch 2027 angespannt. Das liegt am Stellenabbau der Industrie und zu wenig Ausbildungsplätzen. Mit drei Millionen Arbeitssuchenden rechnet die Bundesagentur für Arbeit.",
+        "link": "https://www.tagesschau.de/wirtschaft/konjunktur/arbeitsmarkt-2027-angespannt-nahles-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Liveblog zum US-Angriff: ++ Kuba will militärische Eskalation vermeiden ++",
+        "text": "Kubas Präsident Diaz-Canel will eine militärische Eskalation vermeiden - und hat die US-Begründung für die Angriffe zurückgewiesen. Laut US-Außenminister Rubio richtete sich die Attacke gegen ein Drohnenprogramm.",
+        "link": "https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html"
+      }
+    ],
+    "intl": [
+      {
+        "source": "Tagesschau",
+        "title": "Angriffe der USA: Was Trump von Kuba verlangt",
+        "text": "Offiziell begründete US-Präsident Trump den Militärschlag gegen Kuba mit dessen Raketen- und Drohnenarsenal. Doch zwischen Washington und Havanna gibt es noch weitere Streitpunkte. Von Samuel Jackisch.",
+        "link": "https://www.tagesschau.de/ausland/amerika/usa-forderungen-kuba-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "US-Angriff auf Kuba: Sicherheitsexperte Lange zu Trumps Plänen",
+        "text": "Die USA haben Ziele in Kuba angegriffen. Sicherheitsexperte Lange rechnet mit weiteren Militäroperationen. Im Interview erklärt er, was Washington erreichen will und was der Iran damit zu tun hat.",
+        "link": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "US-Chipexporte: Trump unterschreibt nicht - will aber kein Veto",
+        "text": "Der US-Kongress will den Export von KI-Chips nach China strenger kontrollieren - und hat dafür ein Gesetz verabschiedet. Präsident Trump kündigte nun an, nicht zu unterzeichnen. Stoppen will er es aber auch nicht.",
+        "link": "https://www.tagesschau.de/ausland/amerika/trump-ki-chips-china-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "FAQ: Kommt es zu einer Eskalation zwischen den USA und Kuba?",
+        "text": "Seit Monaten erhöht die Trump-Regierung den Druck auf die kubanische Führung. Nun haben die USA ihre militärische Präsenz in der Region offenbar weiter verstärkt. Was deutet auf einen Militäreinsatz hin? Was spricht dagegen?",
+        "link": "https://www.tagesschau.de/ausland/amerika/faq-usa-kuba-drohungen-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Sicherheitsrat Israels berät: Eisenkot und Herzog verurteilen Gewalt",
+        "text": "Nach erneuten Ausschreitungen in Tel Aviv verurteilen Premierminister Eisenkot und Staatspräsident Herzog die Gewalt. Der Nationale Sicherheitsrat prüft Maßnahmen, besonders gegen Angriffe auf arabische Israelis.",
+        "link": "https://www.tagesschau.de/ausland/europa/eisenkot-herzog-sicherheitsrat-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Erneut Tote bei russischen Angriffen in der Ukraine",
+        "text": "Bei erneuten Angriffen sind in der Ukraine mindestens zwölf Menschen ums Leben gekommen. Die Ukraine setzte Präsident Selenskyj zufolge erstmals eine selbst entwickelte ballistische Rakete auf russischem Gebiet ein.",
+        "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html"
+      }
+    ],
+    "eu": [
+      {
+        "source": "EU-Kommission",
+        "title": "Kommission zahlt mehr als 33 Mrd. EUR an Abschlusszahlungen an Italien, Rumänien und die Slowakei aus und schließt damit ein wegweisendes Kapitel der Erholung und des Wandels in Europa ab",
+        "text": "European Commission Pressemitteilung Brussels, 28 Dec 2026 Die Europäische Kommission hat heute Abschlusszahlungen in Höhe von 33 Mrd. EUR im Rahmen der Aufbau- und Resilienzfazilität (ARF) an Italien, Rumänien und die Slowakei ausgezahlt und damit dieses wegweisende Instrument a",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2892"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Statement by President von der Leyen on the violation of the Finnish airspace",
+        "text": "European Commission Statement Brussels, 25 Dec 2026 On Christmas Day, we receive worrying confirmation of yet another violation of European airspace.\nThis time, by a missile charged with explosives, very likely from Russia, flying over Finnish territory.",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Statement by the President of the European Commission, the President of the European Council, the President of France, the Chancellor of Germany, the President of the Council of Ministers of Italy, and the Prime Ministers of Poland and the United Kingdom",
+        "text": "European Commission Statement Brussels, 24 Dec 2026 We welcome the holiday ceasefires in Ukraine announced by President Trump from December 24th through December 26th, from December 31st through January 2nd and f...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2925"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Tägliche Nachrichten 23 / 12 / 2026",
+        "text": "European Commission Nachrichten des Tages Brussels, 23 Dec 2026 Kommission zahlt im Rahmen von NextGenerationEU mehr als 38 Mrd. EUR an Bulgarien, Kroatien, Griechenland, Ungarn, die Niederlande und Polen *Die Europäische Ko...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/mex_26_2921"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Kommission zahlt im Rahmen von NextGenerationEU* mehr als 38 Mrd. EUR an Bulgarien, Kroatien, Griechenland, Ungarn, die Niederlande und Polen aus",
+        "text": "European Commission Pressemitteilung Brussels, 23 Dec 2026 Die Europäische Kommission hat heute mehr als 38 Mrd. EUR an Bulgarien, Kroatien, Griechenland, Ungarn, die Niederlande und Polen ausgezahlt, um wichtige Investitionen und Reformen zu unterstützen, die in ihren nationalen",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2920"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Factsheet: Europe chooses science - 2026 in review",
+        "text": "European Commission Factsheet Brussels, 23 Dec 2026   Factsheet: Europe chooses science - 2026 in review Factsheet: Europe chooses science - 2026 in review",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2919"
+      }
+    ],
+    "markt": [
+      {
+        "source": "Tagesschau",
+        "title": "Marktbericht: DAX tastet sich in Richtung Rekordhoch",
+        "text": "Trotz der US-amerikanischen Angriffe auf Kuba ist der Deutsche Aktienindex mit leichten Gewinnen in den Tag gestartet. Damit setzt sich die vergangene Woche gestartete Jahresendrally weiter fort.",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-weihnachten-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Wirtschaft rechnet mit mehr Produktion, aber mit kaum mehr Jobs",
+        "text": "Das Institut der deutschen Wirtschaft hat 50 Verbände zu ihren Aussichten für das kommende Jahr befragt. Die Hälfte geht von einer höheren Produktion aus. Doch nur fünf Verbände rechnen damit, dass zusätzliche Jobs entstehen.",
+        "link": "https://www.tagesschau.de/wirtschaft/iw-konjunktur-zuversicht-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Konjunkturumfrage: Jeder vierte Industriebetrieb streicht Stellen",
+        "text": "Deutschlands Industrie droht weiterhin Stellenabbau: Hohe Energiekosten und Bürokratie belasten sie. Investitionen wandern ins Ausland. KI und Start-ups sorgen für Hoffnung - sie könnten neue Arbeitsplätze schaffen.",
+        "link": "https://www.tagesschau.de/wirtschaft/unternehmen/dihk-stellenabbau-2027-100.html"
+      }
+    ]
+  },
+  "independent": [
+    {
+      "source": "netzpolitik.org",
+      "title": "Autistici/Inventati: „Heute sind wir es, morgen ist es jemand anderes“",
+      "text": "Die Sanktionen gegen A/I brachten auch Bedrohungen für andere mit sich.    –   : Screenshot: media.ccc.deIm September 2026 stellte das italienische Internetkollektiv Autistici/Inventati seinen Betrieb ein – aufgrund von US-Sanktionen und der Einstufung als „Globale Terroristen“. ",
+      "link": "https://netzpolitik.org/2026/autistici-inventati-heute-sind-wir-es-morgen-ist-es-jemand-anderes/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Digitale Brieftasche „d‑you“: Von gebrochenen Versprechen und „faktischem Nutzungszwang“",
+      "text": "Die IT-Sicherheitsforscherin Bianca Kastl auf dem 40c3.    –   CC-BY-NC-SA 4.0: netzpolitik.orgIn wenigen Tagen startet bundesweit die digitale Brieftasche „d‑you“. Auf dem Chaos Communication Congress geht die IT-Sicherheitsforscherin Bianca Kastl der Frage nach, welche Versprec",
+      "link": "https://netzpolitik.org/2026/digitale-brieftasche-dyou-von-gebrochenen-versprechen-und-faktischem-nutzungszwang/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Breakpoint: Zukunft ist ein Verb",
+      "text": "Wohin geht die Zukunft und wer bestimmt das?    –   Gemeinfrei-ähnlich freigegeben durch unsplash.com: Javier Allegue Barros2026 war das Jahr des Tech-Doomerismus. Doch die Zukunft liegt in unserer Hand und unsere eigene Freiheit will von uns erkämpft werden. Eine Ermutigung.",
+      "link": "https://netzpolitik.org/2026/breakpoint-zukunft-ist-ein-verb/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "KW 52: Die Woche, in der uns Optimismus angesteckt hat",
+      "text": "–   : Fraktal, generiert mit MandelBrowser von Tomasz ŚmigielskiDie 52. Kalenderwoche geht zu Ende. Wir haben 16 neue Texte mit insgesamt 169.961 Zeichen veröffentlicht. Willkommen zum netzpolitischen Wochenrückblick.",
+      "link": "https://netzpolitik.org/2026/kw-52-die-woche-in-der-uns-optimismus-angesteckt-hat/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Widerstand gegen Überwachung: Zwei Leben für Grundrechte",
+      "text": "Proteste für Datenschutz wie im Jahr 1987 erscheinen heute weit weg.    –   Alle Rechte vorbehalten: IMAGO / teamworkChrista Wiese und Udo Kauß waren schon beim Protest gegen die Volkszählung in den 80er Jahren dabei – und sie kämpfen noch heute für Datenschutz. Weil der für sie ",
+      "link": "https://netzpolitik.org/2026/widerstand-gegen-ueberwachung-zwei-leben-fuer-grundrechte/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Interview mit Michel Küppers: „Hinter der Forderung nach Bürokratieabbau stehen Verteilungskonflikte“",
+      "text": "Die Bürokratie hindert uns am Vorankommen, heißt es oft. Aber stimmt das?    –   CC-BY 4.0: https://betterimagesofai.orgWeniger Verwaltung ist gut für die Staatskasse, die Wirtschaft und die Bürger:innen? Der Jurist Michel Küppers misstraut diesem politischen Gemeinplatz. Im Gesp",
+      "link": "https://netzpolitik.org/2026/interview-hinter-der-forderung-nach-buerokratieabbau-stehen-verteilungskonflikte/"
+    }
+  ]
+}
