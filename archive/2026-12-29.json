@@ -1,0 +1,290 @@
+{
+  "updated": "2026-12-29T13:23+00:00",
+  "ticker": {
+    "dax": {
+      "label": "DAX",
+      "value": 26482.5,
+      "unit": "Pkt.",
+      "change_pct": 0.11,
+      "history": [
+        25175.5,
+        25464.9,
+        25787.0,
+        25939.9,
+        26305.6,
+        26454.6,
+        26482.5
+      ]
+    },
+    "nasdaq100": {
+      "label": "Nasdaq 100",
+      "value": 27924.6,
+      "unit": "Pkt.",
+      "change_pct": -0.28,
+      "history": [
+        27406.3,
+        27826.8,
+        27897.9,
+        27528.3,
+        27865.0,
+        28003.5,
+        27924.6
+      ]
+    },
+    "sp500": {
+      "label": "S&P 500",
+      "value": 7419.0,
+      "unit": "Pkt.",
+      "change_pct": -0.16,
+      "history": [
+        7196.6,
+        7301.3,
+        7349.2,
+        7318.1,
+        7378.4,
+        7430.9,
+        7419.0
+      ]
+    },
+    "brent": {
+      "label": "Brent-Öl",
+      "value": 87.8,
+      "unit": "$",
+      "change_pct": -2.66,
+      "history": [
+        90.6,
+        93.9,
+        90.7,
+        90.8,
+        90.2,
+        87.8
+      ]
+    },
+    "gold": {
+      "label": "Gold",
+      "value": 3604.6,
+      "unit": "$",
+      "change_pct": 0.04,
+      "history": [
+        3635.9,
+        3607.3,
+        3618.6,
+        3646.7,
+        3603.1,
+        3604.6
+      ]
+    },
+    "eurusd": {
+      "label": "EUR/USD",
+      "value": 1.0668,
+      "unit": "",
+      "change_pct": -0.28,
+      "history": [
+        1.0731,
+        1.0681,
+        1.0707,
+        1.0703,
+        1.0675,
+        1.0698,
+        1.0668
+      ]
+    },
+    "fed_rate": {
+      "label": "Fed-Leitzins",
+      "value": "3,50–3,75",
+      "unit": "%",
+      "change_pct": 0,
+      "history": null
+    },
+    "ecb_rate": {
+      "label": "EZB-Leitzins",
+      "value": "2,40",
+      "unit": "%",
+      "change_pct": 0,
+      "history": null
+    }
+  },
+  "ticker_relevant": [
+    "dax"
+  ],
+  "hero": {
+    "eyebrow": "TOP-MELDUNG",
+    "title": "KI-Boom treibt US-Konzerne voran - Europa verliert den Anschluss",
+    "text": "Apple, Alphabet, Microsoft und Co. dominieren die Börsen. Neun der zehn wertvollsten Unternehmen der Welt kommen aus den USA. Europas Konzerne verlieren dagegen an Wert. Auch Deutschland fällt zurück.",
+    "link": "https://www.tagesschau.de/wirtschaft/finanzen/boersen-ranking-studie-100.html"
+  },
+  "columns": {
+    "de": [
+      {
+        "source": "Tagesschau",
+        "title": "KI-Boom treibt US-Konzerne voran - Europa verliert den Anschluss",
+        "text": "Apple, Alphabet, Microsoft und Co. dominieren die Börsen. Neun der zehn wertvollsten Unternehmen der Welt kommen aus den USA. Europas Konzerne verlieren dagegen an Wert. Auch Deutschland fällt zurück.",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/boersen-ranking-studie-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Zwischen Rekordzahlen und Reformen: Wie steht es um den Schutz von Frauen?",
+        "text": "Gewalt gegen Frauen nimmt weiter zu. Während die Zahlen der Betroffenen steigen, kämpfen Beratungsstellen und Frauenhäuser um verlässliche Unterstützung - und Betroffene um Sicherheit. Doch es gibt auch Grund zur Hoffnung. Von Kim Lucia Ruoff.",
+        "link": "https://www.tagesschau.de/inland/gesellschaft/gewalt-gegen-frauen-schutz-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Erfolge im All und beim Kampf gegen Krebs: Wissenschaftliche Highlights 2026",
+        "text": "Zum ersten Mal seit über 50 Jahren flogen Astronauten wieder um den Mond, KI löste mathematische Probleme: 2026 gab es einige wissenschaftliche Highlights. Auch deutsche Wissenschaftler waren beteiligt. Von M. Lang und L. Boucheligua.",
+        "link": "https://www.tagesschau.de/wissen/jahresrueckblick-wissenschaft-2026-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Vornamen-Ranking 2026: Noah und Sophia bleiben an der Spitze",
+        "text": "Sie bleiben die Dauerbrenner unter den Babynamen: Noah und Sophia liegen im Ranking für das Jahr 2026 erneut ganz vorn. In der bundesweiten Liste taucht viel Altbewährtes auf - in den Ländern gibt es mehr Abwechslung.",
+        "link": "https://www.tagesschau.de/inland/gesellschaft/beliebte-vornamen-ranking-2026-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Arbeitsminister Schweitzer hält an abschlagsfreier Frührente fest",
+        "text": "\"Die CDU wollte es auch\": Arbeitsminister Schweitzer will größtenteils an der abschlagsfreien Frührente festhalten. Gegenüber der Union zeigte sich der SPD-Politiker zwar kompromissbereit - auf Basis seines Gesetzentwurfs.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/schweitzer-rente-reform-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Nvidia-Skandal: Singapur erhebt Anklage gegen Cloud-Anbieter Megaspeed",
+        "text": "Singapur hat als erstes Land weltweit Anklage gegen Megaspeed erhoben. Dem Unternehmen mit Sitz in Singapur wird vorgeworfen, beim Schmuggel von hochmodernen Nvidia-Chips nach China geholfen zu haben. Von J. Johnston.",
+        "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/singapur-nvidia-megaspeed-100.html"
+      }
+    ],
+    "intl": [
+      {
+        "source": "Tagesschau",
+        "title": "Ukraine und Russland vereinbaren weiteren Gefangenenaustausch",
+        "text": "Mitte Dezember hatten Russland und die Ukraine jeweils 1.000 Kriegsgefangene freigelassen, nun sollen weitere folgen. Insgesamt 1.400 Soldaten sollen bis Neujahr nach Hause können. Vermittelt hatten den Austausch die USA.",
+        "link": "https://www.tagesschau.de/ausland/asien/russland-ukraine-gefangenenaustausch-108.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Erhebliche Zweifel an Bedrohung der USA durch Kuba",
+        "text": "Die Trump-Regierung rechtfertigt die Angriffe auf Kuba mit einer unmittelbaren Bedrohung der USA. Doch Experten können keine Gefahr erkennen, die von dem Inselstaat ausgeht. Auch die Demokraten hegen starke Zweifel. Von Samuel Jackisch.",
+        "link": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-einschaetzung-bedrohungslage-experten-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "FAQ: Wieso Trump gerade jetzt Kuba angreift",
+        "text": "Seit Wochen wurde spekuliert. In der vergangenen Nacht haben die USA Ziele in Kuba angegriffen. Warum jetzt und mit welchem Ziel?",
+        "link": "https://www.tagesschau.de/ausland/amerika/faq-usa-kuba-angriffe-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Kommission soll sich mit Krawallen in Israel befassen",
+        "text": "Immer wieder schlugen zuletzt Proteste gegen die Regierung Eisenkot in Gewalt um. Nun will der Premierminister reagieren. Eine Kommission soll sich mit den Ausschreitungen befassen.",
+        "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-212.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Trump nennt Angriff auf Kuba \"vollen Erfolg\"",
+        "text": "US-Präsident Trump hat den Angriff auf Ziele in Kuba mit einer direkten Bedrohung durch kubanische Drohnen begründet. Man werde nun Gespräche mit der Regierung in Havanna führen - \"und dann lasst uns sehen, was passiert\".",
+        "link": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-104.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Angriffe der USA: Was Trump von Kuba verlangt",
+        "text": "Offiziell begründete US-Präsident Trump den Militärschlag gegen Kuba mit dessen Raketen- und Drohnenarsenal. Doch zwischen Washington und Havanna gibt es noch weitere Streitpunkte. Von Samuel Jackisch.",
+        "link": "https://www.tagesschau.de/ausland/amerika/usa-forderungen-kuba-100.html"
+      }
+    ],
+    "eu": [
+      {
+        "source": "EU-Kommission",
+        "title": "Statement von der Leyen on Cuba",
+        "text": "European Commission Statement Brussels, 28 Dec 2026 We are actively monitoring the situation in Cuba after the US military strikes.\nWe call for maximum restraint, rapid de-escalation and respect for international...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2928"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Kommission zahlt mehr als 33 Mrd. EUR an Abschlusszahlungen an Italien, Rumänien und die Slowakei aus und schließt damit ein wegweisendes Kapitel der Erholung und des Wandels in Europa ab",
+        "text": "European Commission Pressemitteilung Brussels, 28 Dec 2026 Die Europäische Kommission hat heute Abschlusszahlungen in Höhe von 33 Mrd. EUR im Rahmen der Aufbau- und Resilienzfazilität (ARF) an Italien, Rumänien und die Slowakei ausgezahlt und damit dieses wegweisende Instrument a",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2892"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Statement by President von der Leyen on the violation of the Finnish airspace",
+        "text": "European Commission Statement Brussels, 25 Dec 2026 On Christmas Day, we receive worrying confirmation of yet another violation of European airspace.\nThis time, by a missile charged with explosives, very likely from Russia, flying over Finnish territory.",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Statement by the President of the European Commission, the President of the European Council, the President of France, the Chancellor of Germany, the President of the Council of Ministers of Italy, and the Prime Ministers of Poland and the United Kingdom",
+        "text": "European Commission Statement Brussels, 24 Dec 2026 We welcome the holiday ceasefires in Ukraine announced by President Trump from December 24th through December 26th, from December 31st through January 2nd and f...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2925"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Tägliche Nachrichten 23 / 12 / 2026",
+        "text": "European Commission Nachrichten des Tages Brussels, 23 Dec 2026 Kommission zahlt im Rahmen von NextGenerationEU mehr als 38 Mrd. EUR an Bulgarien, Kroatien, Griechenland, Ungarn, die Niederlande und Polen *Die Europäische Ko...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/mex_26_2921"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Kommission zahlt im Rahmen von NextGenerationEU* mehr als 38 Mrd. EUR an Bulgarien, Kroatien, Griechenland, Ungarn, die Niederlande und Polen aus",
+        "text": "European Commission Pressemitteilung Brussels, 23 Dec 2026 Die Europäische Kommission hat heute mehr als 38 Mrd. EUR an Bulgarien, Kroatien, Griechenland, Ungarn, die Niederlande und Polen ausgezahlt, um wichtige Investitionen und Reformen zu unterstützen, die in ihren nationalen",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2920"
+      }
+    ],
+    "markt": [
+      {
+        "source": "Tagesschau",
+        "title": "Ab 2027 fördert der Staat das Aktiensparen - so funktioniert es",
+        "text": "Ab Januar fördert der Staat Wertpapiersparpläne als weitere Säule der Altersvorsorge. Das Aktiensparen soll die Riester-Rente ersetzen. Für wen ist das interessant - und was ist zu beachten? Von Bianca von der Au.",
+        "link": "https://www.tagesschau.de/wirtschaft/verbraucher/altersvorsortedepot-rente-aktienmarkt-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Marktbericht: Deutsche Aktien trotzen den Unsicherheiten",
+        "text": "Der Angriff der USA auf Kuba hat der Jahresendrally an den Börsen einen Dämpfer verpasst. Trotzdem setzen sich in Frankfurt die Kursgewinne fort.",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-jahresendrally-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Marktbericht: DAX setzt Rally trotz US-Angriffs auf Kuba fort",
+        "text": "Der US-Angriff auf Kuba und neue Spannungen im Chipstreit mit China sorgen für Unsicherheit an den Börsen. Der DAX zeigte sich dennoch robust. Er stieg auf den höchsten Wert seit Mitte November.",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-kuba-100.html"
+      }
+    ]
+  },
+  "independent": [
+    {
+      "source": "netzpolitik.org",
+      "title": "Der Countdown läuft: Uns fehlen noch rund 100.000 Euro!",
+      "text": "Es sind nur noch wenige Tage bis zum Jahresende. Wir brauchen noch 100.000 Euro, um unser Spendenziel zu erreichen. Nur dann können wir unsere Arbeit wie gewohnt im kommenden Jahr fortsetzen.",
+      "link": "https://netzpolitik.org/2026/der-countdown-laeuft-uns-fehlen-noch-rund-100-000-euro/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Sicherheitsforscher warnt: Kriminelle können digitale Brieftasche „d‑you“ kapern",
+      "text": "Der Sicherheitsforscher Martin Tschirsich auf dem 40. Chaos Communication Congress in Hamburg.In fünf Tagen geht die digitale Brieftasche „d‑you“ an den Start. Wie einfach sich die Wallet übernehmen lässt, demonstrierte der Sicherheitsforscher Martin Tschirsich auf dem Chaos Comm",
+      "link": "https://netzpolitik.org/2026/sicherheitsforscher-warnt-kriminelle-koennen-digitale-brieftasche-d-you-kapern/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Autistici/Inventati: „Heute sind wir es, morgen ist es jemand anderes“",
+      "text": "Die Sanktionen gegen A/I brachten auch Bedrohungen für andere mit sich.    –   : Screenshot: media.ccc.deIm September 2026 stellte das italienische Internetkollektiv Autistici/Inventati seinen Betrieb ein – aufgrund von US-Sanktionen und der Einstufung als „Globale Terroristen“. ",
+      "link": "https://netzpolitik.org/2026/autistici-inventati-heute-sind-wir-es-morgen-ist-es-jemand-anderes/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Digitale Brieftasche „d‑you“: Von gebrochenen Versprechen und „faktischem Nutzungszwang“",
+      "text": "Die IT-Sicherheitsforscherin Bianca Kastl auf dem 40c3.    –   CC-BY-NC-SA 4.0: netzpolitik.orgIn wenigen Tagen startet bundesweit die digitale Brieftasche „d‑you“. Auf dem Chaos Communication Congress geht die IT-Sicherheitsforscherin Bianca Kastl der Frage nach, welche Versprec",
+      "link": "https://netzpolitik.org/2026/digitale-brieftasche-dyou-von-gebrochenen-versprechen-und-faktischem-nutzungszwang/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Breakpoint: Zukunft ist ein Verb",
+      "text": "Wohin geht die Zukunft und wer bestimmt das?    –   Gemeinfrei-ähnlich freigegeben durch unsplash.com: Javier Allegue Barros2026 war das Jahr des Tech-Doomerismus. Doch die Zukunft liegt in unserer Hand und unsere eigene Freiheit will von uns erkämpft werden. Eine Ermutigung.",
+      "link": "https://netzpolitik.org/2026/breakpoint-zukunft-ist-ein-verb/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "KW 52: Die Woche, in der uns Optimismus angesteckt hat",
+      "text": "–   : Fraktal, generiert mit MandelBrowser von Tomasz ŚmigielskiDie 52. Kalenderwoche geht zu Ende. Wir haben 16 neue Texte mit insgesamt 169.961 Zeichen veröffentlicht. Willkommen zum netzpolitischen Wochenrückblick.",
+      "link": "https://netzpolitik.org/2026/kw-52-die-woche-in-der-uns-optimismus-angesteckt-hat/"
+    }
+  ]
+}

@@ -1,92 +1,92 @@
 {
-  "updated": "2026-12-28T14:00+00:00",
+  "updated": "2026-12-29T13:23+00:00",
   "ticker": {
     "dax": {
       "label": "DAX",
-      "value": 26377.8,
+      "value": 26482.5,
       "unit": "Pkt.",
-      "change_pct": 0.27,
+      "change_pct": 0.11,
       "history": [
-        24823.4,
         25175.5,
         25464.9,
         25787.0,
         25939.9,
         26305.6,
-        26377.8
+        26454.6,
+        26482.5
       ]
     },
     "nasdaq100": {
       "label": "Nasdaq 100",
-      "value": 28003.5,
+      "value": 27924.6,
       "unit": "Pkt.",
-      "change_pct": 0.5,
+      "change_pct": -0.28,
       "history": [
-        26252.7,
         27406.3,
         27826.8,
         27897.9,
         27528.3,
         27865.0,
-        28003.5
+        28003.5,
+        27924.6
       ]
     },
     "sp500": {
       "label": "S&P 500",
-      "value": 7430.9,
+      "value": 7419.0,
       "unit": "Pkt.",
-      "change_pct": 0.71,
+      "change_pct": -0.16,
       "history": [
-        6974.1,
         7196.6,
         7301.3,
         7349.2,
         7318.1,
         7378.4,
-        7430.9
+        7430.9,
+        7419.0
       ]
     },
     "brent": {
       "label": "Brent-Öl",
-      "value": 88.8,
+      "value": 87.8,
       "unit": "$",
-      "change_pct": -2.2,
+      "change_pct": -2.66,
       "history": [
-        90.0,
         90.6,
         93.9,
         90.7,
         90.8,
-        88.8
+        90.2,
+        87.8
       ]
     },
     "gold": {
       "label": "Gold",
-      "value": 3600.7,
+      "value": 3604.6,
       "unit": "$",
-      "change_pct": -1.26,
+      "change_pct": 0.04,
       "history": [
-        3677.9,
         3635.9,
         3607.3,
         3618.6,
         3646.7,
-        3600.7
+        3603.1,
+        3604.6
       ]
     },
     "eurusd": {
       "label": "EUR/USD",
-      "value": 1.0676,
+      "value": 1.0668,
       "unit": "",
-      "change_pct": 0.01,
+      "change_pct": -0.28,
       "history": [
-        1.0672,
         1.0731,
         1.0681,
         1.0707,
         1.0703,
         1.0675,
-        1.0676
+        1.0698,
+        1.0668
       ]
     },
     "fed_rate": {
@@ -105,93 +105,98 @@
     }
   },
   "ticker_relevant": [
-    "dax",
-    "brent"
+    "dax"
   ],
   "hero": {
     "eyebrow": "TOP-MELDUNG",
-    "title": "Bundesregierung bezweifelt Einhaltung des Völkerrechts",
-    "text": "Die Bundesregierung sieht im Angriff der US-Streitkräfte auf Kuba einen möglichen Völkerrechtsverstoß. Sie verweist unter anderem auf das in der UN-Charta verankerte Gewaltverbot. Deutliche Kritik kommt vom Vizekanzler.",
-    "link": "https://www.tagesschau.de/ausland/amerika/us-angriff-kuba-reaktionen-100.html"
+    "title": "KI-Boom treibt US-Konzerne voran - Europa verliert den Anschluss",
+    "text": "Apple, Alphabet, Microsoft und Co. dominieren die Börsen. Neun der zehn wertvollsten Unternehmen der Welt kommen aus den USA. Europas Konzerne verlieren dagegen an Wert. Auch Deutschland fällt zurück.",
+    "link": "https://www.tagesschau.de/wirtschaft/finanzen/boersen-ranking-studie-100.html"
   },
   "columns": {
     "de": [
       {
         "source": "Tagesschau",
-        "title": "Bundesregierung bezweifelt Einhaltung des Völkerrechts",
-        "text": "Die Bundesregierung sieht im Angriff der US-Streitkräfte auf Kuba einen möglichen Völkerrechtsverstoß. Sie verweist unter anderem auf das in der UN-Charta verankerte Gewaltverbot. Deutliche Kritik kommt vom Vizekanzler.",
-        "link": "https://www.tagesschau.de/ausland/amerika/us-angriff-kuba-reaktionen-100.html"
+        "title": "KI-Boom treibt US-Konzerne voran - Europa verliert den Anschluss",
+        "text": "Apple, Alphabet, Microsoft und Co. dominieren die Börsen. Neun der zehn wertvollsten Unternehmen der Welt kommen aus den USA. Europas Konzerne verlieren dagegen an Wert. Auch Deutschland fällt zurück.",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/boersen-ranking-studie-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Was der US-Angriff auf Kuba für die Finanzmärkte bedeutet",
-        "text": "Der US-Angriff auf Kuba verschärft die geopolitische Lage. Während der DAX recht robust bleibt, geraten Kryptowährungen unter Druck. Was bedeutet die Eskalation für die Finanzmärkte? Von Michelle Goddemeier.",
-        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/us-angriff-kuba-maerkte-100.html"
+        "title": "Zwischen Rekordzahlen und Reformen: Wie steht es um den Schutz von Frauen?",
+        "text": "Gewalt gegen Frauen nimmt weiter zu. Während die Zahlen der Betroffenen steigen, kämpfen Beratungsstellen und Frauenhäuser um verlässliche Unterstützung - und Betroffene um Sicherheit. Doch es gibt auch Grund zur Hoffnung. Von Kim Lucia Ruoff.",
+        "link": "https://www.tagesschau.de/inland/gesellschaft/gewalt-gegen-frauen-schutz-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Was ist beim Böllern erlaubt - und was nicht?",
-        "text": "Morgen startet der Verkauf von Pyrotechnik für den Privatgebrauch. Welches Feuerwerk erlaubt ist, wo es verboten ist, und was passiert, wenn etwas schiefgeht: ein Überblick. Von Nikolai Vack.",
-        "link": "https://www.tagesschau.de/inland/innenpolitik/boellern-feuerwerk-silvester-was-ist-erlaubt-100.html"
+        "title": "Erfolge im All und beim Kampf gegen Krebs: Wissenschaftliche Highlights 2026",
+        "text": "Zum ersten Mal seit über 50 Jahren flogen Astronauten wieder um den Mond, KI löste mathematische Probleme: 2026 gab es einige wissenschaftliche Highlights. Auch deutsche Wissenschaftler waren beteiligt. Von M. Lang und L. Boucheligua.",
+        "link": "https://www.tagesschau.de/wissen/jahresrueckblick-wissenschaft-2026-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Fragen und Antworten zur Lage in Kuba",
-        "text": "Eine massive Wirtschaftskrise, Versorgungs- und Energieprobleme sowie der Verlust von wichtigen Verbündeten - auch vor dem US-Angriff befand sich Kuba in einer äußerst schwierigen Lange. Die wichtigsten Fragen und Antworten.",
-        "link": "https://www.tagesschau.de/ausland/amerika/hintergrund-kuba-100.html"
+        "title": "Vornamen-Ranking 2026: Noah und Sophia bleiben an der Spitze",
+        "text": "Sie bleiben die Dauerbrenner unter den Babynamen: Noah und Sophia liegen im Ranking für das Jahr 2026 erneut ganz vorn. In der bundesweiten Liste taucht viel Altbewährtes auf - in den Ländern gibt es mehr Abwechslung.",
+        "link": "https://www.tagesschau.de/inland/gesellschaft/beliebte-vornamen-ranking-2026-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "BA-Chefin Nahles: Arbeitsmarkt bleibt 2027 angespannt",
-        "text": "Der Arbeitsmarkt bleibt wohl auch 2027 angespannt. Das liegt am Stellenabbau der Industrie und zu wenig Ausbildungsplätzen. Mit drei Millionen Arbeitssuchenden rechnet die Bundesagentur für Arbeit.",
-        "link": "https://www.tagesschau.de/wirtschaft/konjunktur/arbeitsmarkt-2027-angespannt-nahles-100.html"
+        "title": "Arbeitsminister Schweitzer hält an abschlagsfreier Frührente fest",
+        "text": "\"Die CDU wollte es auch\": Arbeitsminister Schweitzer will größtenteils an der abschlagsfreien Frührente festhalten. Gegenüber der Union zeigte sich der SPD-Politiker zwar kompromissbereit - auf Basis seines Gesetzentwurfs.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/schweitzer-rente-reform-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Liveblog zum US-Angriff: ++ Kuba will militärische Eskalation vermeiden ++",
-        "text": "Kubas Präsident Diaz-Canel will eine militärische Eskalation vermeiden - und hat die US-Begründung für die Angriffe zurückgewiesen. Laut US-Außenminister Rubio richtete sich die Attacke gegen ein Drohnenprogramm.",
-        "link": "https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html"
+        "title": "Nvidia-Skandal: Singapur erhebt Anklage gegen Cloud-Anbieter Megaspeed",
+        "text": "Singapur hat als erstes Land weltweit Anklage gegen Megaspeed erhoben. Dem Unternehmen mit Sitz in Singapur wird vorgeworfen, beim Schmuggel von hochmodernen Nvidia-Chips nach China geholfen zu haben. Von J. Johnston.",
+        "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/singapur-nvidia-megaspeed-100.html"
       }
     ],
     "intl": [
       {
         "source": "Tagesschau",
+        "title": "Ukraine und Russland vereinbaren weiteren Gefangenenaustausch",
+        "text": "Mitte Dezember hatten Russland und die Ukraine jeweils 1.000 Kriegsgefangene freigelassen, nun sollen weitere folgen. Insgesamt 1.400 Soldaten sollen bis Neujahr nach Hause können. Vermittelt hatten den Austausch die USA.",
+        "link": "https://www.tagesschau.de/ausland/asien/russland-ukraine-gefangenenaustausch-108.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Erhebliche Zweifel an Bedrohung der USA durch Kuba",
+        "text": "Die Trump-Regierung rechtfertigt die Angriffe auf Kuba mit einer unmittelbaren Bedrohung der USA. Doch Experten können keine Gefahr erkennen, die von dem Inselstaat ausgeht. Auch die Demokraten hegen starke Zweifel. Von Samuel Jackisch.",
+        "link": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-einschaetzung-bedrohungslage-experten-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "FAQ: Wieso Trump gerade jetzt Kuba angreift",
+        "text": "Seit Wochen wurde spekuliert. In der vergangenen Nacht haben die USA Ziele in Kuba angegriffen. Warum jetzt und mit welchem Ziel?",
+        "link": "https://www.tagesschau.de/ausland/amerika/faq-usa-kuba-angriffe-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Kommission soll sich mit Krawallen in Israel befassen",
+        "text": "Immer wieder schlugen zuletzt Proteste gegen die Regierung Eisenkot in Gewalt um. Nun will der Premierminister reagieren. Eine Kommission soll sich mit den Ausschreitungen befassen.",
+        "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-212.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Trump nennt Angriff auf Kuba \"vollen Erfolg\"",
+        "text": "US-Präsident Trump hat den Angriff auf Ziele in Kuba mit einer direkten Bedrohung durch kubanische Drohnen begründet. Man werde nun Gespräche mit der Regierung in Havanna führen - \"und dann lasst uns sehen, was passiert\".",
+        "link": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-104.html"
+      },
+      {
+        "source": "Tagesschau",
         "title": "Angriffe der USA: Was Trump von Kuba verlangt",
         "text": "Offiziell begründete US-Präsident Trump den Militärschlag gegen Kuba mit dessen Raketen- und Drohnenarsenal. Doch zwischen Washington und Havanna gibt es noch weitere Streitpunkte. Von Samuel Jackisch.",
         "link": "https://www.tagesschau.de/ausland/amerika/usa-forderungen-kuba-100.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "US-Angriff auf Kuba: Sicherheitsexperte Lange zu Trumps Plänen",
-        "text": "Die USA haben Ziele in Kuba angegriffen. Sicherheitsexperte Lange rechnet mit weiteren Militäroperationen. Im Interview erklärt er, was Washington erreichen will und was der Iran damit zu tun hat.",
-        "link": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-100.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "US-Chipexporte: Trump unterschreibt nicht - will aber kein Veto",
-        "text": "Der US-Kongress will den Export von KI-Chips nach China strenger kontrollieren - und hat dafür ein Gesetz verabschiedet. Präsident Trump kündigte nun an, nicht zu unterzeichnen. Stoppen will er es aber auch nicht.",
-        "link": "https://www.tagesschau.de/ausland/amerika/trump-ki-chips-china-100.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "FAQ: Kommt es zu einer Eskalation zwischen den USA und Kuba?",
-        "text": "Seit Monaten erhöht die Trump-Regierung den Druck auf die kubanische Führung. Nun haben die USA ihre militärische Präsenz in der Region offenbar weiter verstärkt. Was deutet auf einen Militäreinsatz hin? Was spricht dagegen?",
-        "link": "https://www.tagesschau.de/ausland/amerika/faq-usa-kuba-drohungen-100.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "Sicherheitsrat Israels berät: Eisenkot und Herzog verurteilen Gewalt",
-        "text": "Nach erneuten Ausschreitungen in Tel Aviv verurteilen Premierminister Eisenkot und Staatspräsident Herzog die Gewalt. Der Nationale Sicherheitsrat prüft Maßnahmen, besonders gegen Angriffe auf arabische Israelis.",
-        "link": "https://www.tagesschau.de/ausland/europa/eisenkot-herzog-sicherheitsrat-100.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "Erneut Tote bei russischen Angriffen in der Ukraine",
-        "text": "Bei erneuten Angriffen sind in der Ukraine mindestens zwölf Menschen ums Leben gekommen. Die Ukraine setzte Präsident Selenskyj zufolge erstmals eine selbst entwickelte ballistische Rakete auf russischem Gebiet ein.",
-        "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html"
       }
     ],
     "eu": [
+      {
+        "source": "EU-Kommission",
+        "title": "Statement von der Leyen on Cuba",
+        "text": "European Commission Statement Brussels, 28 Dec 2026 We are actively monitoring the situation in Cuba after the US military strikes.\nWe call for maximum restraint, rapid de-escalation and respect for international...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2928"
+      },
       {
         "source": "EU-Kommission",
         "title": "Kommission zahlt mehr als 33 Mrd. EUR an Abschlusszahlungen an Italien, Rumänien und die Slowakei aus und schließt damit ein wegweisendes Kapitel der Erholung und des Wandels in Europa ab",
@@ -221,36 +226,42 @@
         "title": "Kommission zahlt im Rahmen von NextGenerationEU* mehr als 38 Mrd. EUR an Bulgarien, Kroatien, Griechenland, Ungarn, die Niederlande und Polen aus",
         "text": "European Commission Pressemitteilung Brussels, 23 Dec 2026 Die Europäische Kommission hat heute mehr als 38 Mrd. EUR an Bulgarien, Kroatien, Griechenland, Ungarn, die Niederlande und Polen ausgezahlt, um wichtige Investitionen und Reformen zu unterstützen, die in ihren nationalen",
         "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2920"
-      },
-      {
-        "source": "EU-Kommission",
-        "title": "Factsheet: Europe chooses science - 2026 in review",
-        "text": "European Commission Factsheet Brussels, 23 Dec 2026   Factsheet: Europe chooses science - 2026 in review Factsheet: Europe chooses science - 2026 in review",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2919"
       }
     ],
     "markt": [
       {
         "source": "Tagesschau",
-        "title": "Marktbericht: DAX tastet sich in Richtung Rekordhoch",
-        "text": "Trotz der US-amerikanischen Angriffe auf Kuba ist der Deutsche Aktienindex mit leichten Gewinnen in den Tag gestartet. Damit setzt sich die vergangene Woche gestartete Jahresendrally weiter fort.",
-        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-weihnachten-100.html"
+        "title": "Ab 2027 fördert der Staat das Aktiensparen - so funktioniert es",
+        "text": "Ab Januar fördert der Staat Wertpapiersparpläne als weitere Säule der Altersvorsorge. Das Aktiensparen soll die Riester-Rente ersetzen. Für wen ist das interessant - und was ist zu beachten? Von Bianca von der Au.",
+        "link": "https://www.tagesschau.de/wirtschaft/verbraucher/altersvorsortedepot-rente-aktienmarkt-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Wirtschaft rechnet mit mehr Produktion, aber mit kaum mehr Jobs",
-        "text": "Das Institut der deutschen Wirtschaft hat 50 Verbände zu ihren Aussichten für das kommende Jahr befragt. Die Hälfte geht von einer höheren Produktion aus. Doch nur fünf Verbände rechnen damit, dass zusätzliche Jobs entstehen.",
-        "link": "https://www.tagesschau.de/wirtschaft/iw-konjunktur-zuversicht-100.html"
+        "title": "Marktbericht: Deutsche Aktien trotzen den Unsicherheiten",
+        "text": "Der Angriff der USA auf Kuba hat der Jahresendrally an den Börsen einen Dämpfer verpasst. Trotzdem setzen sich in Frankfurt die Kursgewinne fort.",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-jahresendrally-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Konjunkturumfrage: Jeder vierte Industriebetrieb streicht Stellen",
-        "text": "Deutschlands Industrie droht weiterhin Stellenabbau: Hohe Energiekosten und Bürokratie belasten sie. Investitionen wandern ins Ausland. KI und Start-ups sorgen für Hoffnung - sie könnten neue Arbeitsplätze schaffen.",
-        "link": "https://www.tagesschau.de/wirtschaft/unternehmen/dihk-stellenabbau-2027-100.html"
+        "title": "Marktbericht: DAX setzt Rally trotz US-Angriffs auf Kuba fort",
+        "text": "Der US-Angriff auf Kuba und neue Spannungen im Chipstreit mit China sorgen für Unsicherheit an den Börsen. Der DAX zeigte sich dennoch robust. Er stieg auf den höchsten Wert seit Mitte November.",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-kuba-100.html"
       }
     ]
   },
   "independent": [
+    {
+      "source": "netzpolitik.org",
+      "title": "Der Countdown läuft: Uns fehlen noch rund 100.000 Euro!",
+      "text": "Es sind nur noch wenige Tage bis zum Jahresende. Wir brauchen noch 100.000 Euro, um unser Spendenziel zu erreichen. Nur dann können wir unsere Arbeit wie gewohnt im kommenden Jahr fortsetzen.",
+      "link": "https://netzpolitik.org/2026/der-countdown-laeuft-uns-fehlen-noch-rund-100-000-euro/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Sicherheitsforscher warnt: Kriminelle können digitale Brieftasche „d‑you“ kapern",
+      "text": "Der Sicherheitsforscher Martin Tschirsich auf dem 40. Chaos Communication Congress in Hamburg.In fünf Tagen geht die digitale Brieftasche „d‑you“ an den Start. Wie einfach sich die Wallet übernehmen lässt, demonstrierte der Sicherheitsforscher Martin Tschirsich auf dem Chaos Comm",
+      "link": "https://netzpolitik.org/2026/sicherheitsforscher-warnt-kriminelle-koennen-digitale-brieftasche-d-you-kapern/"
+    },
     {
       "source": "netzpolitik.org",
       "title": "Autistici/Inventati: „Heute sind wir es, morgen ist es jemand anderes“",
@@ -274,18 +285,6 @@
       "title": "KW 52: Die Woche, in der uns Optimismus angesteckt hat",
       "text": "–   : Fraktal, generiert mit MandelBrowser von Tomasz ŚmigielskiDie 52. Kalenderwoche geht zu Ende. Wir haben 16 neue Texte mit insgesamt 169.961 Zeichen veröffentlicht. Willkommen zum netzpolitischen Wochenrückblick.",
       "link": "https://netzpolitik.org/2026/kw-52-die-woche-in-der-uns-optimismus-angesteckt-hat/"
-    },
-    {
-      "source": "netzpolitik.org",
-      "title": "Widerstand gegen Überwachung: Zwei Leben für Grundrechte",
-      "text": "Proteste für Datenschutz wie im Jahr 1987 erscheinen heute weit weg.    –   Alle Rechte vorbehalten: IMAGO / teamworkChrista Wiese und Udo Kauß waren schon beim Protest gegen die Volkszählung in den 80er Jahren dabei – und sie kämpfen noch heute für Datenschutz. Weil der für sie ",
-      "link": "https://netzpolitik.org/2026/widerstand-gegen-ueberwachung-zwei-leben-fuer-grundrechte/"
-    },
-    {
-      "source": "netzpolitik.org",
-      "title": "Interview mit Michel Küppers: „Hinter der Forderung nach Bürokratieabbau stehen Verteilungskonflikte“",
-      "text": "Die Bürokratie hindert uns am Vorankommen, heißt es oft. Aber stimmt das?    –   CC-BY 4.0: https://betterimagesofai.orgWeniger Verwaltung ist gut für die Staatskasse, die Wirtschaft und die Bürger:innen? Der Jurist Michel Küppers misstraut diesem politischen Gemeinplatz. Im Gesp",
-      "link": "https://netzpolitik.org/2026/interview-hinter-der-forderung-nach-buerokratieabbau-stehen-verteilungskonflikte/"
     }
   ]
 }
