@@ -1,0 +1,299 @@
+{
+  "updated": "2026-12-30T12:39+00:00",
+  "ticker": {
+    "dax": {
+      "label": "DAX",
+      "value": 26547.7,
+      "unit": "Pkt.",
+      "change_pct": 0.2,
+      "history": [
+        25464.9,
+        25787.0,
+        25939.9,
+        26305.6,
+        26454.6,
+        26493.6,
+        26547.7
+      ]
+    },
+    "nasdaq100": {
+      "label": "Nasdaq 100",
+      "value": 27755.8,
+      "unit": "Pkt.",
+      "change_pct": -0.6,
+      "history": [
+        27826.8,
+        27897.9,
+        27528.3,
+        27865.0,
+        28003.5,
+        27924.6,
+        27755.8
+      ]
+    },
+    "sp500": {
+      "label": "S&P 500",
+      "value": 7393.4,
+      "unit": "Pkt.",
+      "change_pct": -0.35,
+      "history": [
+        7301.3,
+        7349.2,
+        7318.1,
+        7378.4,
+        7430.9,
+        7419.0,
+        7393.4
+      ]
+    },
+    "brent": {
+      "label": "Brent-Öl",
+      "value": 85.1,
+      "unit": "$",
+      "change_pct": -4.81,
+      "history": [
+        90.6,
+        93.9,
+        90.7,
+        90.8,
+        90.2,
+        89.4,
+        85.1
+      ]
+    },
+    "gold": {
+      "label": "Gold",
+      "value": 3538.6,
+      "unit": "$",
+      "change_pct": -0.72,
+      "history": [
+        3635.9,
+        3607.3,
+        3618.6,
+        3646.7,
+        3603.1,
+        3564.2,
+        3538.6
+      ]
+    },
+    "eurusd": {
+      "label": "EUR/USD",
+      "value": 1.0611,
+      "unit": "",
+      "change_pct": -0.61,
+      "history": [
+        1.0681,
+        1.0707,
+        1.0703,
+        1.0675,
+        1.0698,
+        1.0676,
+        1.0611
+      ]
+    },
+    "fed_rate": {
+      "label": "Fed-Leitzins",
+      "value": "3,50–3,75",
+      "unit": "%",
+      "change_pct": 0,
+      "history": null
+    },
+    "ecb_rate": {
+      "label": "EZB-Leitzins",
+      "value": "2,40",
+      "unit": "%",
+      "change_pct": 0,
+      "history": null
+    }
+  },
+  "ticker_relevant": [
+    "dax",
+    "fed_rate"
+  ],
+  "hero": {
+    "eyebrow": "TOP-MELDUNG",
+    "title": "Bundesverfassungsgericht sieht Rechte zweier Asylbewerberinnen verletzt",
+    "text": "Das Bundesverfassungsgericht hat den Klagen von zwei Frauen stattgegeben, deren Asylanträge in Grenzverfahren am Frankfurter Flughafen abgelehnt worden waren. Es sah das Grundrecht der Schutzsuchenden auf effektiven Rechtsschutz verletzt.",
+    "link": "https://www.tagesschau.de/inland/bundesverfassungsgericht-asylverfahren-flughafen-100.html"
+  },
+  "columns": {
+    "de": [
+      {
+        "source": "Tagesschau",
+        "title": "Bundesverfassungsgericht sieht Rechte zweier Asylbewerberinnen verletzt",
+        "text": "Das Bundesverfassungsgericht hat den Klagen von zwei Frauen stattgegeben, deren Asylanträge in Grenzverfahren am Frankfurter Flughafen abgelehnt worden waren. Es sah das Grundrecht der Schutzsuchenden auf effektiven Rechtsschutz verletzt.",
+        "link": "https://www.tagesschau.de/inland/bundesverfassungsgericht-asylverfahren-flughafen-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Begegnungen, die ARD-Korrespondenten im Jahr 2026 beeindruckt haben",
+        "text": "Beim Blick zurück auf 2026 gibt es genügend Nachrichten, die sorgenvoll stimmen können. Doch was ist mit den positiven Geschichten? ARD-Korrespondenten berichten über Momente aus dem zu Ende gehenden Jahr, die ihnen für 2027 Mut machen.",
+        "link": "https://www.tagesschau.de/ausland/europa/rueckblick-2026-bewegende-begegnungen-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Russisches Abwehrsystem S-400 nicht mehr in der Türkei",
+        "text": "Jahrelang belastete der Streit über das russische Waffensystem S-400 die Beziehungen zwischen der Türkei und den USA - und stand dem Kauf moderner US-Kampfjets im Weg. Nun wurde das russische Abwehrsystem aus der Türkei gebracht.",
+        "link": "https://www.tagesschau.de/ausland/europa/tuerkei-russisches-luftabwehrsystem-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Folgen für Wahlkämpfe und Koalitionen: Wie die AfD die Merz-CDU verändert",
+        "text": "Die AfD-Minderheitsregierung in Sachsen-Anhalt birgt für die Merz-CDU ein hohes Risiko. Was im Landtag geschieht, könnte Wahlkämpfe, Koalitionen und die Parteispitze erschüttern - die fünf größten Probleme der CDU. Von Tina Handel.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/cdu-dilemma-ausbilck-2027-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Extremisten oder Staat - wer hat die Macht im Libanon?",
+        "text": "Libanons Regierung steht unter internationalem Druck. Sie soll die Hisbollah entwaffnen. Doch Anhänger der schiitischen Miliz protestieren seit Wochen. Wer hat im Libanon das Gewaltmonopol? Von Sabina Matthay.",
+        "link": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-machtfrage-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Debatte über Facharzttermine: Krankenkassen gegen \"Strafgebühren\"",
+        "text": "Wer einen Termin beim Facharzt möchte, soll erst eine Überweisung vom Hausarzt brauchen. Ohne Überweisung könnte laut Ärztevertretern eine Gebühr fällig werden. Krankenkassen und Patientenvertreter halten davon wenig.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/strafgebuehren-facharzttermine-krankenkassen-100.html"
+      }
+    ],
+    "intl": [
+      {
+        "source": "Tagesschau",
+        "title": "Bundesanwaltschaft ermittelt: Brandanschlag im Auftrag Russlands geplant?",
+        "text": "Die Bundesanwaltschaft ermittelt in Baden-Württemberg wegen Terrorverdachts: Zwei Letten sollen einen Brandanschlag auf ein Ingenieurbüro geplant haben, mutmaßlich im Auftrag russischer Kreise.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/letten-sabotageverdacht-bundesanwaltschaft-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
+        "text": "Wenige Stunden vor der geplanten Silvester-Waffenruhe hat Russland die Ukraine nochmals massiv mit Raketen und Drohnen attackiert. Auch Russland meldete Angriffe mit Toten und Verletzten. Heute sollen Gefangene ausgetauscht werden.",
+        "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Angriff auf Kuba bringt USA im UN-Sicherheitsrat scharfe Kritik ein",
+        "text": "Die USA bleiben auch bei einer Sondersitzung im UN-Sicherheitsrat bei ihrer Darstellung: Kuba habe ein für die USA gefährliches Arsenal aufgebaut. Insbesondere China und Russland üben scharfe Kritik am Vorgehen der Trump-Regierung.",
+        "link": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-104.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Ukraine und Russland vereinbaren weiteren Gefangenenaustausch",
+        "text": "Mitte Dezember hatten Russland und die Ukraine jeweils 1.000 Kriegsgefangene freigelassen, nun sollen weitere folgen. Jeweils 1.400 Soldaten sollen bis Neujahr nach Hause können. Vermittelt hatten den Austausch die USA.",
+        "link": "https://www.tagesschau.de/ausland/asien/russland-ukraine-gefangenenaustausch-108.html"
+      }
+    ],
+    "eu": [
+      {
+        "source": "EU-Kommission",
+        "title": "Video Message by President von der Leyen on the 20th anniversary of Bulgaria's membership in the European Union",
+        "text": "European Commission Speech Brussels, 30 Dec 2026 “Check against delivery”\n \nDear Bulgarians,\nTwenty years ago, we welcomed Bulgaria back into the European family. On that day in 2007 Bulgaria joined our common...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2908"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Commission marks 20 years of EU membership for Bulgaria and Romania",
+        "text": "European Commission Press release Brussels, 30 Dec 2026 On 1 January 2027 the European Union will celebrate the 20th anniversary of Bulgaria's and Romania's EU membership.",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2913"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Factsheet on the 20th anniversary of Romania's membership in the European Union",
+        "text": "European Commission Factsheet Brussels, 30 Dec 2026   Factsheet on the 20th anniversary of Romania's membership in the European Union Factsheet on the 20th anniversary of Romania's membership in the EU",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2924"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Video Message by President von der Leyen on the 20th anniversary of Romania's membership in the European Union",
+        "text": "European Commission Speech Brussels, 30 Dec 2026 “Check against delivery”\n \nDear Romanians,\nTwenty years ago, Romania took its place in our European family. On that day in 2007, you returned to the heart of Eu...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2907"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Factsheet on the 20th anniversary of Bulgaria's membership in the European Union",
+        "text": "European Commission Factsheet Brussels, 30 Dec 2026   Factsheet on the 20th anniversary of Bulgaria's membership in the European Union Factsheet on the 20th anniversary of Bulgaria's membership in the EU",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2923"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Statement by President von der Leyen on Cuba",
+        "text": "European Commission Statement Brussels, 28 Dec 2026 We are actively monitoring the situation in Cuba after the US military strikes.\nWe call for maximum restraint, rapid de-escalation and respect for international...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2928"
+      }
+    ],
+    "markt": [
+      {
+        "source": "Tagesschau",
+        "title": "Inflation im neuen Jahr: Erstmal steigen die Preise - und dann?",
+        "text": "Europas Währungshüter erwarten für 2027 einen neuen Inflationsschub. Die Analyse ist aber umstritten. Als sicher gilt hingegen, dass die Preise in Deutschland erst mal steigen werden. Von Klaus-Rainer Jackisch.",
+        "link": "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-inflationsrate-ezb-prognose-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "DAX 2026: Die größten Gewinner und Verlierer des Jahres",
+        "text": "Ein turbulentes Börsenjahr neigt sich dem Ende zu. Während der DAX zulegen konnte, fällt die Bilanz der einzelnen Unternehmen unterschiedlich aus. Wer überzeugte und wer enttäuschte im Jahr 2026? Von Michelle Goddemeier.",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/boersenjahr-dax-verlierer-gewinner-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Marktbericht: DAX startet kleinen Endspurt",
+        "text": "Fast sah es so aus, als könnte dem DAX zum Jahresende die Puste ausgehen. Doch allen Unkenrufen zum Trotz konnte der Deutsche Aktienindex zu Handelsbeginn leicht zulegen.",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-endspurt-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Wirtschaftsweiser Truger erwartet höhere Steuern",
+        "text": "Auf den Haushalt für 2027 konnte sich die Koalition nur nach langem Ringen mühsam einigen. Doch auch im Jahr darauf müssen Milliardenlücken gestopft werden. Der Wirtschaftsweise Truger hält Steuererhöhungen deshalb für kaum vermeidbar.",
+        "link": "https://www.tagesschau.de/wirtschaft/konjunktur/truger-steuererhoehungen-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Marktbericht: Jahresendrally im DAX geht langsamer weiter",
+        "text": "Nach sechs Gewinntagen in Folge hat der DAX erneut zugelegt. Die Aufwärtsbewegung fiel am vorletzten Handelstag des Jahres allerdings verhaltener aus. In den USA warten Anleger auf Impulse der Notenbank Fed.",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-jahresendrally-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Ab 2027 fördert der Staat das Aktiensparen - so funktioniert es",
+        "text": "Ab Januar fördert der Staat Wertpapiersparpläne als weitere Säule der Altersvorsorge. Das Aktiensparen soll die Riester-Rente ersetzen. Für wen ist das interessant - und was ist zu beachten? Von Bianca von der Au.",
+        "link": "https://www.tagesschau.de/wirtschaft/verbraucher/altersvorsortedepot-rente-aktienmarkt-100.html"
+      }
+    ]
+  },
+  "independent": [
+    {
+      "source": "netzpolitik.org",
+      "title": "Pick-up-Artists und Tradwives: „Heute kann man als junger Mensch regelrecht in diese Welt hineingezogen werden“",
+      "text": "Expertin für Verschwörungserzählungen: Autorin Katharina Nocun.    –   CC-BY 4.0: Gordon WeltersSie verbreiten queerfeindliche und antifeministische Rollenbilder und erreichen damit ein junges Publikum, das sich selbst nicht als rechts versteht. Im Interview erklärt Autorin Katha",
+      "link": "https://netzpolitik.org/2026/pick-up-artists-und-tradwives-heute-kann-man-als-junger-mensch-regelrecht-in-diese-welt-hineingezogen-werden/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Betriebsräte: Wie Angestellte KI-Bullshit am Arbeitsplatz stoppen können",
+      "text": "Betriebsrätin tiamat auf der Bühne des 40C3.    –   CC-BY 4.0: 40C3Ausbeuterische Chef*innen hassen diese Tricks: Wenn sogenannte KI-Tools Angestellte überwachen, triezen oder ersetzen sollen, dann können Menschen im Betriebsrat helfen. Beim 40C3 stellt die Vorsitzende eines Betr",
+      "link": "https://netzpolitik.org/2026/betriebsraete-wie-angestellte-ki-bullshit-am-arbeitsplatz-stoppen-koennen/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Staatstrojaner per Online-Werbung: Das gesamte System gehört unter die Lupe",
+      "text": "Big Brother is watching the EU    –   Gemeinfrei-ähnlich freigegeben durch unsplash.com: Andrei CastanhaDas EU-Parlament hat kürzlich erstmalig über Staatstrojaner diskutiert, die gezielt über Online-Werbung ausgespielt werden. Nun hat einer der Forscher, die die neue Überwachung",
+      "link": "https://netzpolitik.org/2026/staatstrojaner-per-online-werbung-das-gesamte-system-gehoert-unter-die-lupe/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Aiaiai-Kollektiv fordert: KI-freie Räume an Hochschulen",
+      "text": "Dominik Gangl und Sarah Fitterer auf auf dem 40. Chaos Communication Congress in Hamburg.Generative KI verändert das Lernen und Forschen an Hochschulen und nimmt Studierenden immer mehr den Raum für kritisches Denken. Gleichzeitig profitiert KI-Big-Tech von öffentlich finanzierte",
+      "link": "https://netzpolitik.org/2026/aiaiai-kollektiv-fordert-ki-freie-raeume-an-hochschulen/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Kampagne gegen Kids Act: Digital- und Jugendorganisationen warnen vor „digitalem Hausarrest“",
+      "text": "Keine Internet-Spaziergänge ohne Altersnachweis. (Symbolbild)    –   Gemeinfrei-ähnlich freigegeben durch unsplash.com: Unsplash / Margo Evardson; Bearbeitung: netzpolitik.org13 Organisation lehnen die von der EU-Kommission geplanten Alterskontrollen ab und fordern ein besseres I",
+      "link": "https://netzpolitik.org/2026/kampagne-gegen-kids-act-digital-und-jugendorganisationen-warnen-vor-digitalem-hausarrest/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Der Countdown läuft: Uns fehlen noch rund 50.000 Euro!",
+      "text": "Es sind nur noch 2 Tage bis zum Jahresende. Wir brauchen noch 50.000 Euro, um unser Spendenziel zu erreichen. Nur dann können wir unsere Arbeit wie gewohnt im kommenden Jahr fortsetzen.",
+      "link": "https://netzpolitik.org/2026/der-countdown-laeuft-uns-fehlen-noch-rund-100-000-euro/"
+    }
+  ]
+}
