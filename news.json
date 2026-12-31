@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-30T12:39+00:00",
+  "updated": "2026-12-31T12:56+00:00",
   "ticker": {
     "dax": {
       "label": "DAX",
-      "value": 26547.7,
+      "value": 26585.1,
       "unit": "Pkt.",
-      "change_pct": 0.2,
+      "change_pct": 0.35,
       "history": [
         25464.9,
         25787.0,
@@ -13,82 +13,82 @@
         26305.6,
         26454.6,
         26493.6,
-        26547.7
+        26585.1
       ]
     },
     "nasdaq100": {
       "label": "Nasdaq 100",
-      "value": 27755.8,
+      "value": 27555.2,
       "unit": "Pkt.",
-      "change_pct": -0.6,
+      "change_pct": -0.72,
       "history": [
-        27826.8,
         27897.9,
         27528.3,
         27865.0,
         28003.5,
         27924.6,
-        27755.8
+        27755.8,
+        27555.2
       ]
     },
     "sp500": {
       "label": "S&P 500",
-      "value": 7393.4,
+      "value": 7331.4,
       "unit": "Pkt.",
-      "change_pct": -0.35,
+      "change_pct": -0.84,
       "history": [
-        7301.3,
         7349.2,
         7318.1,
         7378.4,
         7430.9,
         7419.0,
-        7393.4
+        7393.4,
+        7331.4
       ]
     },
     "brent": {
       "label": "Brent-Öl",
-      "value": 85.1,
+      "value": 89.1,
       "unit": "$",
-      "change_pct": -4.81,
+      "change_pct": 2.41,
       "history": [
-        90.6,
         93.9,
         90.7,
         90.8,
         90.2,
         89.4,
-        85.1
+        87.0,
+        89.1
       ]
     },
     "gold": {
       "label": "Gold",
-      "value": 3538.6,
+      "value": 3567.0,
       "unit": "$",
-      "change_pct": -0.72,
+      "change_pct": 0.95,
       "history": [
-        3635.9,
         3607.3,
         3618.6,
         3646.7,
         3603.1,
         3564.2,
-        3538.6
+        3533.6,
+        3567.0
       ]
     },
     "eurusd": {
       "label": "EUR/USD",
-      "value": 1.0611,
+      "value": 1.0588,
       "unit": "",
-      "change_pct": -0.61,
+      "change_pct": -0.39,
       "history": [
-        1.0681,
         1.0707,
         1.0703,
         1.0675,
         1.0698,
         1.0676,
-        1.0611
+        1.0629,
+        1.0588
       ]
     },
     "fed_rate": {
@@ -108,77 +108,90 @@
   },
   "ticker_relevant": [
     "dax",
-    "fed_rate"
+    "brent",
+    "eurusd"
   ],
   "hero": {
     "eyebrow": "TOP-MELDUNG",
-    "title": "Bundesverfassungsgericht sieht Rechte zweier Asylbewerberinnen verletzt",
-    "text": "Das Bundesverfassungsgericht hat den Klagen von zwei Frauen stattgegeben, deren Asylanträge in Grenzverfahren am Frankfurter Flughafen abgelehnt worden waren. Es sah das Grundrecht der Schutzsuchenden auf effektiven Rechtsschutz verletzt.",
-    "link": "https://www.tagesschau.de/inland/bundesverfassungsgericht-asylverfahren-flughafen-100.html"
+    "title": "Mindestens 65 Tote nach Lawinen-Abgang in Kaschmir",
+    "text": "Schwere Schneefälle haben im indisch kontrollierten Teil Kaschmirs ganze Ortschaften von der Außenwelt abgeschnitten. Die Behörden melden mindestens 65 Tote nach einem Lawinenabgang im Gurez-Tal.",
+    "link": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html"
   },
   "columns": {
     "de": [
       {
         "source": "Tagesschau",
-        "title": "Bundesverfassungsgericht sieht Rechte zweier Asylbewerberinnen verletzt",
-        "text": "Das Bundesverfassungsgericht hat den Klagen von zwei Frauen stattgegeben, deren Asylanträge in Grenzverfahren am Frankfurter Flughafen abgelehnt worden waren. Es sah das Grundrecht der Schutzsuchenden auf effektiven Rechtsschutz verletzt.",
-        "link": "https://www.tagesschau.de/inland/bundesverfassungsgericht-asylverfahren-flughafen-100.html"
+        "title": "Mindestens 65 Tote nach Lawinen-Abgang in Kaschmir",
+        "text": "Schwere Schneefälle haben im indisch kontrollierten Teil Kaschmirs ganze Ortschaften von der Außenwelt abgeschnitten. Die Behörden melden mindestens 65 Tote nach einem Lawinenabgang im Gurez-Tal.",
+        "link": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Begegnungen, die ARD-Korrespondenten im Jahr 2026 beeindruckt haben",
-        "text": "Beim Blick zurück auf 2026 gibt es genügend Nachrichten, die sorgenvoll stimmen können. Doch was ist mit den positiven Geschichten? ARD-Korrespondenten berichten über Momente aus dem zu Ende gehenden Jahr, die ihnen für 2027 Mut machen.",
-        "link": "https://www.tagesschau.de/ausland/europa/rueckblick-2026-bewegende-begegnungen-100.html"
+        "title": "Was das Ende des \"Tankrabatts\" für die Autofahrer bedeutet",
+        "text": "Der Ende des \"Tankrabatts\" sorgt für Staus an den Zapfsäulen. Viele wollen mit einem vollen Tank ins neue Jahr starten, bevor die Preise steigen. Womit müssen Autofahrer rechnen? Und was bringt der Spritpreisdeckel?",
+        "link": "https://www.tagesschau.de/wirtschaft/verbraucher/spritpreise-tankrabatt-spritpreisdeckel-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Russisches Abwehrsystem S-400 nicht mehr in der Türkei",
-        "text": "Jahrelang belastete der Streit über das russische Waffensystem S-400 die Beziehungen zwischen der Türkei und den USA - und stand dem Kauf moderner US-Kampfjets im Weg. Nun wurde das russische Abwehrsystem aus der Türkei gebracht.",
-        "link": "https://www.tagesschau.de/ausland/europa/tuerkei-russisches-luftabwehrsystem-100.html"
+        "title": "Schwer statt spritzig: Wie der Klimawandel den Sekt gefährdet",
+        "text": "Heiße Sommer werden zum Problem für Sektproduzenten. Wollen sie weiterhin Sekt in der gewohnten Qualität herstellen, müssen sie sich anpassen - im Weinberg und im Keller. Von M. Holzreiter und D. Bartoschek.",
+        "link": "https://www.tagesschau.de/wirtschaft/verbraucher/klimawandel-folgen-sekt-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Folgen für Wahlkämpfe und Koalitionen: Wie die AfD die Merz-CDU verändert",
-        "text": "Die AfD-Minderheitsregierung in Sachsen-Anhalt birgt für die Merz-CDU ein hohes Risiko. Was im Landtag geschieht, könnte Wahlkämpfe, Koalitionen und die Parteispitze erschüttern - die fünf größten Probleme der CDU. Von Tina Handel.",
-        "link": "https://www.tagesschau.de/inland/innenpolitik/cdu-dilemma-ausbilck-2027-100.html"
+        "title": "Kampf gegen riskantes Trinken: Was die Regierung ändern will",
+        "text": "Jeder dritte Erwachsene in Deutschland trinkt so viel Alkohol, dass er oder sie mit gesundheitlichen Folgen rechnen muss. Das Gesundheitsministerium will riskantes Trinkverhalten verringern. Aber wie? Von Nicolas Ecker.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/bundesregierung-alkohol-praevention-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Extremisten oder Staat - wer hat die Macht im Libanon?",
-        "text": "Libanons Regierung steht unter internationalem Druck. Sie soll die Hisbollah entwaffnen. Doch Anhänger der schiitischen Miliz protestieren seit Wochen. Wer hat im Libanon das Gewaltmonopol? Von Sabina Matthay.",
-        "link": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-machtfrage-100.html"
+        "title": "Libanon: Trotz wachsender Spannungen endet UNIFIL-Mission",
+        "text": "Fast 50 Jahre lang haben die Blauhelme die Umsetzung der Waffenruhe zwischen Israel und dem Libanon überwacht. Heute läuft das Mandat aus - trotz der wachsenden Spannungen zwischen den Ländern. Von Sabina Matthay.",
+        "link": "https://www.tagesschau.de/ausland/asien/libanon-ende-unifil-100.html"
       },
       {
         "source": "Tagesschau",
-        "title": "Debatte über Facharzttermine: Krankenkassen gegen \"Strafgebühren\"",
-        "text": "Wer einen Termin beim Facharzt möchte, soll erst eine Überweisung vom Hausarzt brauchen. Ohne Überweisung könnte laut Ärztevertretern eine Gebühr fällig werden. Krankenkassen und Patientenvertreter halten davon wenig.",
-        "link": "https://www.tagesschau.de/inland/innenpolitik/strafgebuehren-facharzttermine-krankenkassen-100.html"
+        "title": "Ein Jahr nach Brand von Crans-Montana: Der schwere Weg zurück",
+        "text": "Vor einem Jahr starben bei einem Brand in einer Bar in Crans-Montana 41 Menschen, die meisten Jugendliche. Die Aufarbeitung der Katastrophe ist ein Mammutverfahren, das Hinterbliebene und Überlebende erneut fordert. Von S. Dodt.",
+        "link": "https://www.tagesschau.de/ausland/europa/schweiz-katastrophe-crans-montana-ein-jahr-danach-100.html"
       }
     ],
     "intl": [
       {
         "source": "Tagesschau",
+        "title": "Ukraine-Krieg: Größter Gefangenenaustausch abgeschlossen",
+        "text": "Der bislang größte Austausch von Soldaten aus Gefangenschaft im Verlauf des Ukraine-Kriegs ist abgeschlossen. Insgesamt kamen mehr als 3.400 ukrainische und russische Soldaten frei. Parallel dazu trat eine weitere Waffenruhe in Kraft.",
+        "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-136.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Trump setzt Importverbot für chinesische Autos in Kraft",
+        "text": "Mit US-Präsident Trumps Unterschrift tritt jetzt das im Dezember beschlossene Importverbot für chinesische Autos in Kraft. China protestiert scharf und wirft den USA Protektionismus vor.",
+        "link": "https://www.tagesschau.de/ausland/asien/china-usa-automobile-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Angriffe und Gefangenenaustausch vor neuer Waffenruhe in Ukraine",
+        "text": "Zum Jahreswechsel sollen erneut für 48 Stunden die Waffen schweigen. Gleichzeitig tauschen die Ukraine und Russland weitere Kriegsgefangene aus. Kurz vor Inkrafttreten der Feuerpause gab es aber nochmals heftige Angriffe.",
+        "link": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-156.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Snap schließt Vergleich im Jugendschutz-Streit in den USA",
+        "text": "Der App Snapchat wird vorgeworfen, junge Nutzer süchtig zu machen. Jetzt will der Betreiber Snap bis zu eine halbe Milliarde Dollar zahlen, um Klagen in den USA beizulegen. Zudem soll es neue Regeln für die Nutzung der App geben.",
+        "link": "https://www.tagesschau.de/wirtschaft/unternehmen/snap-vergleich-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Weiterer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
+        "text": "Bis morgen wollen die Ukraine und Russland 1.400 Kriegsgefangene freilassen - pünktlich zu Neujahr. Schon Anfang des Monats hatte es einen Austausch gegeben.",
+        "link": "https://www.tagesschau.de/ausland/gefangenenaustausch-ukraine-russland-114.html"
+      },
+      {
+        "source": "Tagesschau",
         "title": "Bundesanwaltschaft ermittelt: Brandanschlag im Auftrag Russlands geplant?",
-        "text": "Die Bundesanwaltschaft ermittelt in Baden-Württemberg wegen Terrorverdachts: Zwei Letten sollen einen Brandanschlag auf ein Ingenieurbüro geplant haben, mutmaßlich im Auftrag russischer Kreise.",
+        "text": "Nach der Enthüllung von Plänen für einen Brandanschlag in Baden-Württemberg hat die Bundesanwaltschaft die Ermittlungen an sich gezogen. Sie vermutet Russland dahinter. Die Bundesregierung erwägt diplomatische Schritte.",
         "link": "https://www.tagesschau.de/inland/innenpolitik/letten-sabotageverdacht-bundesanwaltschaft-100.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
-        "text": "Wenige Stunden vor der geplanten Silvester-Waffenruhe hat Russland die Ukraine nochmals massiv mit Raketen und Drohnen attackiert. Auch Russland meldete Angriffe mit Toten und Verletzten. Heute sollen Gefangene ausgetauscht werden.",
-        "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "Angriff auf Kuba bringt USA im UN-Sicherheitsrat scharfe Kritik ein",
-        "text": "Die USA bleiben auch bei einer Sondersitzung im UN-Sicherheitsrat bei ihrer Darstellung: Kuba habe ein für die USA gefährliches Arsenal aufgebaut. Insbesondere China und Russland üben scharfe Kritik am Vorgehen der Trump-Regierung.",
-        "link": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-104.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "Ukraine und Russland vereinbaren weiteren Gefangenenaustausch",
-        "text": "Mitte Dezember hatten Russland und die Ukraine jeweils 1.000 Kriegsgefangene freigelassen, nun sollen weitere folgen. Jeweils 1.400 Soldaten sollen bis Neujahr nach Hause können. Vermittelt hatten den Austausch die USA.",
-        "link": "https://www.tagesschau.de/ausland/asien/russland-ukraine-gefangenenaustausch-108.html"
       }
     ],
     "eu": [
@@ -214,12 +227,24 @@
       },
       {
         "source": "EU-Kommission",
-        "title": "Statement by President von der Leyen on Cuba",
-        "text": "European Commission Statement Brussels, 28 Dec 2026 We are actively monitoring the situation in Cuba after the US military strikes.\nWe call for maximum restraint, rapid de-escalation and respect for international...",
-        "link": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2928"
+        "title": "Erklärung von Präsidentin von der Leyen zu Kuba",
+        "text": "European Commission Erklärung Brussels, 30 Dec 2026 Wir überwachen die Lage in Kuba nach den US-amerikanischen Militärschlägen aktiv.\nWir rufen zu größtmöglicher Zurückhaltung, zu schneller Deeskalation und zur E...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/statement_26_2928"
       }
     ],
     "markt": [
+      {
+        "source": "Tagesschau",
+        "title": "Börsenjahr 2026: Ölpreise und KI geben die Richtung vor",
+        "text": "2026 war ein wechselhaftes Jahr an der Börse. Rekordhochs trafen auf geopolitische Schocks, Inflations- und Zinsängste. Die KI-Branche erlebte ein Wechselbad der Gefühle. Von Till Bücker.",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/boerse-jahresrueckblick-2026-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Marktbericht: DAX beendet Börsenjahr mit deutlichem Plus",
+        "text": "Ein Börsenjahr mit vielen Überraschungen geht zu Ende. Der DAX hat sich zum Schluss noch einmal kräftig nach oben gearbeitet. Für 2027 erwarten Experten weitere Kursgewinne, allerdings in moderatem Umfang.",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-endspurt-100.html"
+      },
       {
         "source": "Tagesschau",
         "title": "Inflation im neuen Jahr: Erstmal steigen die Preise - und dann?",
@@ -231,34 +256,28 @@
         "title": "DAX 2026: Die größten Gewinner und Verlierer des Jahres",
         "text": "Ein turbulentes Börsenjahr neigt sich dem Ende zu. Während der DAX zulegen konnte, fällt die Bilanz der einzelnen Unternehmen unterschiedlich aus. Wer überzeugte und wer enttäuschte im Jahr 2026? Von Michelle Goddemeier.",
         "link": "https://www.tagesschau.de/wirtschaft/finanzen/boersenjahr-dax-verlierer-gewinner-100.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "Marktbericht: DAX startet kleinen Endspurt",
-        "text": "Fast sah es so aus, als könnte dem DAX zum Jahresende die Puste ausgehen. Doch allen Unkenrufen zum Trotz konnte der Deutsche Aktienindex zu Handelsbeginn leicht zulegen.",
-        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-endspurt-100.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "Wirtschaftsweiser Truger erwartet höhere Steuern",
-        "text": "Auf den Haushalt für 2027 konnte sich die Koalition nur nach langem Ringen mühsam einigen. Doch auch im Jahr darauf müssen Milliardenlücken gestopft werden. Der Wirtschaftsweise Truger hält Steuererhöhungen deshalb für kaum vermeidbar.",
-        "link": "https://www.tagesschau.de/wirtschaft/konjunktur/truger-steuererhoehungen-100.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "Marktbericht: Jahresendrally im DAX geht langsamer weiter",
-        "text": "Nach sechs Gewinntagen in Folge hat der DAX erneut zugelegt. Die Aufwärtsbewegung fiel am vorletzten Handelstag des Jahres allerdings verhaltener aus. In den USA warten Anleger auf Impulse der Notenbank Fed.",
-        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-jahresendrally-100.html"
-      },
-      {
-        "source": "Tagesschau",
-        "title": "Ab 2027 fördert der Staat das Aktiensparen - so funktioniert es",
-        "text": "Ab Januar fördert der Staat Wertpapiersparpläne als weitere Säule der Altersvorsorge. Das Aktiensparen soll die Riester-Rente ersetzen. Für wen ist das interessant - und was ist zu beachten? Von Bianca von der Au.",
-        "link": "https://www.tagesschau.de/wirtschaft/verbraucher/altersvorsortedepot-rente-aktienmarkt-100.html"
       }
     ]
   },
   "independent": [
+    {
+      "source": "netzpolitik.org",
+      "title": "Schulstreiks: Schüler*innen gegen Wehrpflicht",
+      "text": "Der Schüler Valentin sprach auf dem 40. Chaos Communication Congress vom Protest gegen die Wehrpflicht.    –   CC-BY 4.0: 40c3Junge Menschen wehren sich gegen eine mögliche Wehrpflicht. Auf dem 40. Chaos Communication Congress erzählte der 18-jährige Valentin, wie sich Schüler*in",
+      "link": "https://netzpolitik.org/2026/schulstreiks-schuelerinnen-gegen-wehrpflicht/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Spendenaktion: Ihr seid die beste Community der Welt!",
+      "text": "–   : Andreas Rasmussen - UnsplashWir haben unser Spendenziel erreicht! Für uns ist das eine riesengroße Erleichterung und Ansporn zugleich. Wir danken euch von Herzen für eure Unterstützung, euren Zuspruch und das große Vertrauen, das ihr uns entgegenbringt.",
+      "link": "https://netzpolitik.org/2026/spendenaktion-ihr-seid-die-beste-community-der-welt/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Smarte Rauchmelder: So genau kann Vonovia Wohnungen überwachen",
+      "text": "Moderne Rauchmelder erfassen, was in der Wohnung gerade los ist. (Symbolbild)    –   Gemeinfrei-ähnlich freigegeben durch unsplash.com: Tsuyoshi Kozu, Bearbeitung: netzpolitik.orgWas erzählen smarte Rauchmelder über Bewohner*innen von Wohnungen? Eine Feldstudie zeigt: Menschen se",
+      "link": "https://netzpolitik.org/2026/smarte-rauchmelder-so-genau-kann-vonovia-wohnungen-ueberwachen/"
+    },
     {
       "source": "netzpolitik.org",
       "title": "Pick-up-Artists und Tradwives: „Heute kann man als junger Mensch regelrecht in diese Welt hineingezogen werden“",
@@ -276,24 +295,6 @@
       "title": "Staatstrojaner per Online-Werbung: Das gesamte System gehört unter die Lupe",
       "text": "Big Brother is watching the EU    –   Gemeinfrei-ähnlich freigegeben durch unsplash.com: Andrei CastanhaDas EU-Parlament hat kürzlich erstmalig über Staatstrojaner diskutiert, die gezielt über Online-Werbung ausgespielt werden. Nun hat einer der Forscher, die die neue Überwachung",
       "link": "https://netzpolitik.org/2026/staatstrojaner-per-online-werbung-das-gesamte-system-gehoert-unter-die-lupe/"
-    },
-    {
-      "source": "netzpolitik.org",
-      "title": "Aiaiai-Kollektiv fordert: KI-freie Räume an Hochschulen",
-      "text": "Dominik Gangl und Sarah Fitterer auf auf dem 40. Chaos Communication Congress in Hamburg.Generative KI verändert das Lernen und Forschen an Hochschulen und nimmt Studierenden immer mehr den Raum für kritisches Denken. Gleichzeitig profitiert KI-Big-Tech von öffentlich finanzierte",
-      "link": "https://netzpolitik.org/2026/aiaiai-kollektiv-fordert-ki-freie-raeume-an-hochschulen/"
-    },
-    {
-      "source": "netzpolitik.org",
-      "title": "Kampagne gegen Kids Act: Digital- und Jugendorganisationen warnen vor „digitalem Hausarrest“",
-      "text": "Keine Internet-Spaziergänge ohne Altersnachweis. (Symbolbild)    –   Gemeinfrei-ähnlich freigegeben durch unsplash.com: Unsplash / Margo Evardson; Bearbeitung: netzpolitik.org13 Organisation lehnen die von der EU-Kommission geplanten Alterskontrollen ab und fordern ein besseres I",
-      "link": "https://netzpolitik.org/2026/kampagne-gegen-kids-act-digital-und-jugendorganisationen-warnen-vor-digitalem-hausarrest/"
-    },
-    {
-      "source": "netzpolitik.org",
-      "title": "Der Countdown läuft: Uns fehlen noch rund 50.000 Euro!",
-      "text": "Es sind nur noch 2 Tage bis zum Jahresende. Wir brauchen noch 50.000 Euro, um unser Spendenziel zu erreichen. Nur dann können wir unsere Arbeit wie gewohnt im kommenden Jahr fortsetzen.",
-      "link": "https://netzpolitik.org/2026/der-countdown-laeuft-uns-fehlen-noch-rund-100-000-euro/"
     }
   ]
 }
