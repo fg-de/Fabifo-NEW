@@ -1,0 +1,286 @@
+{
+  "updated": "2027-01-01T13:28+00:00",
+  "ticker": {
+    "dax": {
+      "label": "DAX",
+      "value": 26585.1,
+      "unit": "Pkt.",
+      "change_pct": 0.35,
+      "history": [
+        25464.9,
+        25787.0,
+        25939.9,
+        26305.6,
+        26454.6,
+        26493.6,
+        26585.1
+      ]
+    },
+    "nasdaq100": {
+      "label": "Nasdaq 100",
+      "value": 27264.4,
+      "unit": "Pkt.",
+      "change_pct": -1.06,
+      "history": [
+        27528.3,
+        27865.0,
+        28003.5,
+        27924.6,
+        27755.8,
+        27555.2,
+        27264.4
+      ]
+    },
+    "sp500": {
+      "label": "S&P 500",
+      "value": 7265.6,
+      "unit": "Pkt.",
+      "change_pct": -0.9,
+      "history": [
+        7318.1,
+        7378.4,
+        7430.9,
+        7419.0,
+        7393.4,
+        7331.4,
+        7265.6
+      ]
+    },
+    "brent": {
+      "label": "Brent-Öl",
+      "value": 90.3,
+      "unit": "$",
+      "change_pct": 3.79,
+      "history": [
+        93.9,
+        90.7,
+        90.8,
+        90.2,
+        89.4,
+        87.0,
+        90.3
+      ]
+    },
+    "gold": {
+      "label": "Gold",
+      "value": 3596.7,
+      "unit": "$",
+      "change_pct": 1.79,
+      "history": [
+        3607.3,
+        3618.6,
+        3646.7,
+        3603.1,
+        3564.2,
+        3533.6,
+        3596.7
+      ]
+    },
+    "eurusd": {
+      "label": "EUR/USD",
+      "value": 1.0552,
+      "unit": "",
+      "change_pct": -0.42,
+      "history": [
+        1.0703,
+        1.0675,
+        1.0698,
+        1.0676,
+        1.0629,
+        1.0597,
+        1.0552
+      ]
+    },
+    "fed_rate": {
+      "label": "Fed-Leitzins",
+      "value": "3,50–3,75",
+      "unit": "%",
+      "change_pct": 0,
+      "history": null
+    },
+    "ecb_rate": {
+      "label": "EZB-Leitzins",
+      "value": "2,40",
+      "unit": "%",
+      "change_pct": 0,
+      "history": null
+    }
+  },
+  "ticker_relevant": [
+    "brent"
+  ],
+  "hero": {
+    "eyebrow": "TOP-MELDUNG",
+    "title": "Brüchige Waffenruhe - Kiew meldet sechs Tote bei russischen Angriffen",
+    "text": "Eine Waffenruhe über Neujahr sollte eine kurze Verschnaufpause im russisch-ukrainischen Krieg ermöglichen. Dennoch gab es neue Angriffe - nach Angaben Kiews wurden sechs Zivilisten in der Ukraine getötet.",
+    "link": "https://www.tagesschau.de/ausland/europa/ukraine-feuerpause-jahreswechsel-100.html"
+  },
+  "columns": {
+    "de": [
+      {
+        "source": "Tagesschau",
+        "title": "Brüchige Waffenruhe - Kiew meldet sechs Tote bei russischen Angriffen",
+        "text": "Eine Waffenruhe über Neujahr sollte eine kurze Verschnaufpause im russisch-ukrainischen Krieg ermöglichen. Dennoch gab es neue Angriffe - nach Angaben Kiews wurden sechs Zivilisten in der Ukraine getötet.",
+        "link": "https://www.tagesschau.de/ausland/europa/ukraine-feuerpause-jahreswechsel-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Katholische Kirche: Papst Leo XIV. ruft an Neujahr zu Frieden auf",
+        "text": "Frieden bleibt das Leitmotiv von Leo XIV.: Bei einer Messe im Petersdom appelliert der Papst, die Spaltung in einer konfliktreichen Welt zu überwinden. Mahnende Worte findet er erneut zum technologischen Fortschritt.",
+        "link": "https://www.tagesschau.de/ausland/europa/katholische-kirche-papst-neujahr-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Was die AfD im Westen vom Osten lernen will",
+        "text": "2026 war ein Jahr, in dem die AfD so erfolgreich war wie nie - vor allem im Osten. Sie stellt zum ersten Mal eine Landesregierung. Was lernt die Partei daraus für die Wahlen im neuen Jahr, die alle im Westen stattfinden? Von Gabor Halasz.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/afd-superwahljahr-landtagswahlen-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Trotz Verbots - Toter und Verletzte bei Böllerei in den Niederlande",
+        "text": "In den Niederlanden galt erstmals ein umfassendes Verbot für den Verkauf und die Verwendung von Feuerwerkskörpern. Doch viele Menschen deckten sich trotzdem ein. Ein Mann starb.",
+        "link": "https://www.tagesschau.de/ausland/europa/niederlande-silvester-boellerverbot-toter-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Verbot in Kraft: EU verbietet Importe von russischem Flüssiggas",
+        "text": "Die EU hat zum Jahreswechsel die Einfuhr von russischem Flüssiggas verboten. Damit will die EU ihre Energieabhängigkeit weiter reduzieren und Moskau Einnahmen zur Finanzierung seines Angriffskriegs gegen die Ukraine entziehen.",
+        "link": "https://www.tagesschau.de/ausland/fluessiggas-eu-russland-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Katastrophe von Crans-Montana - Angehörige und Überlebende gedenken der Opfer",
+        "text": "41 Menschen starben, 115 weitere wurden verletzt - vor einem Jahr endete eine fröhliche Silvesterparty im Schweizer Skiort Crans-Montana in einer Katastrophe. Am Jahrestag wird der Opfer gedacht.",
+        "link": "https://www.tagesschau.de/ausland/europa/schweiz-katastrophe-crans-montana-ein-jahr-danach-102.html"
+      }
+    ],
+    "intl": [
+      {
+        "source": "Tagesschau",
+        "title": "Gazastreifen: Mindestens 14 Tote bei israelischen Angriffen",
+        "text": "Seit Oktober 2025 gilt in Gaza eine Waffenruhe, doch immer wieder gibt es Angriffe. Nun sind dabei nach palästinensischen Angaben erneut mindestens 14 Menschen gestorben. Israel sagt, die Luftschläge hätten Terroristen gegolten.",
+        "link": "https://www.tagesschau.de/ausland/asien/gazastreifen-angriffe-tote-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "USA erhöhen im Handelsstreit mit Kanada die Zölle auf Autos und Autoteile",
+        "text": "Im Handelsstreit mit Kanada will die US-Regierung die Einfuhrzölle auf Autos und Autoteile von bisher 25 auf 35 Prozent erhöhen. Kanadas Premier Carney spricht von einemVerstoß gegen Handelsabkommen und droht Maßnahmen an.",
+        "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/usa-kanada-zoelle-autos-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Wiener Neujahrskonzert: Sender-Boykott aus Solidarität mit Ukraine",
+        "text": "Weil diesmal ein Russe die Wiener Philharmoniker dirigiert, hat der ukrainische Sender die Übertragung des Neujahrskonzerts abgesagt. Die baltischen Länder schließen sich an. Beim Orchester selbst reagiert man irritiert.",
+        "link": "https://www.tagesschau.de/ausland/europa/wien-neujahrskonzert-boykott-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Jahreswechsel in der Ukraine zwischen Freude und gebrochener Waffenruhe",
+        "text": "Viele sind gezeichnet von Gewalt und Mangel, doch jetzt überwiegt die Freude: Zum Jahreswechsel wurden weitere Kriegsgefangene ausgetauscht. In Kiew hoffen die Menschen auf eine Nacht ohne Angriffe. Doch die Waffenruhe hält nur bedingt. Von R. Barth.",
+        "link": "https://www.tagesschau.de/ausland/europa/ukraine-silvester-waffenruhe-kriegsgefangene-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "CIA-Bericht widerspricht Trumps Gründen für Kuba-Angriff",
+        "text": "Ein Bericht der CIA widerlegt offenbar die Argumentation von US-Präsident Trump für den Angriff auf Kuba. Demnach habe keine unmittelbare Gefahr durch kubanische Drohnen bestanden, berichten US-Medien.",
+        "link": "https://www.tagesschau.de/ausland/amerika/kuba-usa-drohnen-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Ukraine-Krieg: Größter Gefangenenaustausch abgeschlossen",
+        "text": "Der bislang größte Austausch von Soldaten aus Gefangenschaft im Verlauf des Ukraine-Kriegs ist abgeschlossen. Insgesamt kamen mehr als 3.400 ukrainische und russische Soldaten frei. Parallel dazu trat eine weitere Waffenruhe in Kraft.",
+        "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-136.html"
+      }
+    ],
+    "eu": [
+      {
+        "source": "EU-Kommission",
+        "title": "Handels- und Investitionsabkommen zwischen der EU und Indonesien treten in Kraft",
+        "text": "European Commission Pressemitteilung Brussels, 01 Jan 2027 Heute, am 1. Januar 2027, werden das umfassende Wirtschaftspartnerschaftsabkommen (CEPA) und das Investitionsschutzabkommen (IPA) zwischen der EU und Indonesien vorläufig angewandt.",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2912"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Video Message by President von der Leyen on the 20th anniversary of Bulgaria's membership in the European Union",
+        "text": "European Commission Speech Brussels, 30 Dec 2026 “Check against delivery”\n \nDear Bulgarians,\nTwenty years ago, we welcomed Bulgaria back into the European family. On that day in 2007 Bulgaria joined our common...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2908"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Commission marks 20 years of EU membership for Bulgaria and Romania",
+        "text": "European Commission Press release Brussels, 30 Dec 2026 On 1 January 2027 the European Union will celebrate the 20th anniversary of Bulgaria's and Romania's EU membership.",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2913"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Factsheet on the 20th anniversary of Romania's membership in the European Union",
+        "text": "European Commission Factsheet Brussels, 30 Dec 2026   Factsheet on the 20th anniversary of Romania's membership in the European Union Factsheet on the 20th anniversary of Romania's membership in the EU",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2924"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Video Message by President von der Leyen on the 20th anniversary of Romania's membership in the European Union",
+        "text": "European Commission Speech Brussels, 30 Dec 2026 “Check against delivery”\n \nDear Romanians,\nTwenty years ago, Romania took its place in our European family. On that day in 2007, you returned to the heart of Eu...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2907"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Factsheet on the 20th anniversary of Bulgaria's membership in the European Union",
+        "text": "European Commission Factsheet Brussels, 30 Dec 2026   Factsheet on the 20th anniversary of Bulgaria's membership in the European Union Factsheet on the 20th anniversary of Bulgaria's membership in the EU",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2923"
+      }
+    ],
+    "markt": [
+      {
+        "source": "Tagesschau",
+        "title": "Börsenausblick 2027: Gute Wachstumsaussichten - Risiken bleiben",
+        "text": "Wahlen in Frankreich, Iran-Krieg und die Finanzierung von KI : 2027 stehen viele Entscheidungen an, die die Wirtschaft und die Finanzmärkte prägen werden. Turbulenzen sind nicht ausgeschlossen. Von Claudia Wehrle.",
+        "link": "https://www.tagesschau.de/wirtschaft/boerse/jahresausblick-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Börsenjahr 2026: Ölpreise und KI geben die Richtung vor",
+        "text": "2026 war ein wechselhaftes Jahr an der Börse. Rekordhochs trafen auf geopolitische Schocks, Inflations- und Zinsängste. Die KI-Branche erlebte ein Wechselbad der Gefühle. Von Till Bücker.",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/boerse-jahresrueckblick-2026-100.html"
+      }
+    ]
+  },
+  "independent": [
+    {
+      "source": "netzpolitik.org",
+      "title": "Public Domain Day: Eine Reise durchs Europa des zwanzigsten Jahrhunderts",
+      "text": "Ausschnitt eines sowjetischen Propagandaplakats von Alexander Rodtschenko. \"Bücher aus allen Wissensgebieten\" steht darauf geschrieben.    –   Gemeinfrei: Alexander RodtschenkoIm Jahr 2027 werden viele Werke gemeinfrei. Im Leben und Wirken der Künstler:innen und Denker:innen spie",
+      "link": "https://netzpolitik.org/2027/public-domain-day-eine-reise-durchs-europa-des-zwanzigsten-jahrhunderts/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Schulstreiks: Schüler*innen gegen Wehrpflicht",
+      "text": "Der Schüler Valentin sprach auf dem 40. Chaos Communication Congress vom Protest gegen die Wehrpflicht.    –   CC-BY 4.0: 40c3Junge Menschen wehren sich gegen eine mögliche Wehrpflicht. Auf dem 40. Chaos Communication Congress erzählte der 18-jährige Valentin, wie sich Schüler*in",
+      "link": "https://netzpolitik.org/2026/schulstreiks-schuelerinnen-gegen-wehrpflicht/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Spendenaktion: Ihr seid die beste Community der Welt!",
+      "text": "–   : Andreas Rasmussen - UnsplashWir haben unser Spendenziel erreicht! Für uns ist das eine riesengroße Erleichterung und Ansporn zugleich. Wir danken euch von Herzen für eure Unterstützung, euren Zuspruch und das große Vertrauen, das ihr uns entgegenbringt.",
+      "link": "https://netzpolitik.org/2026/spendenaktion-ihr-seid-die-beste-community-der-welt/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Smarte Rauchmelder: So genau kann Vonovia Wohnungen überwachen",
+      "text": "Moderne Rauchmelder erfassen, was in der Wohnung gerade los ist. (Symbolbild)    –   Gemeinfrei-ähnlich freigegeben durch unsplash.com: Tsuyoshi Kozu, Bearbeitung: netzpolitik.orgWas erzählen smarte Rauchmelder über Bewohner*innen von Wohnungen? Eine Feldstudie zeigt: Menschen se",
+      "link": "https://netzpolitik.org/2026/smarte-rauchmelder-so-genau-kann-vonovia-wohnungen-ueberwachen/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Pick-up-Artists und Tradwives: „Heute kann man als junger Mensch regelrecht in diese Welt hineingezogen werden“",
+      "text": "Expertin für Verschwörungserzählungen: Autorin Katharina Nocun.    –   CC-BY 4.0: Gordon WeltersSie verbreiten queerfeindliche und antifeministische Rollenbilder und erreichen damit ein junges Publikum, das sich selbst nicht als rechts versteht. Im Interview erklärt Autorin Katha",
+      "link": "https://netzpolitik.org/2026/pick-up-artists-und-tradwives-heute-kann-man-als-junger-mensch-regelrecht-in-diese-welt-hineingezogen-werden/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Betriebsräte: Wie Angestellte KI-Bullshit am Arbeitsplatz stoppen können",
+      "text": "Betriebsrätin tiamat auf der Bühne des 40C3.    –   CC-BY 4.0: 40C3Ausbeuterische Chef*innen hassen diese Tricks: Wenn sogenannte KI-Tools Angestellte überwachen, triezen oder ersetzen sollen, dann können Menschen im Betriebsrat helfen. Beim 40C3 stellt die Vorsitzende eines Betr",
+      "link": "https://netzpolitik.org/2026/betriebsraete-wie-angestellte-ki-bullshit-am-arbeitsplatz-stoppen-koennen/"
+    }
+  ]
+}
