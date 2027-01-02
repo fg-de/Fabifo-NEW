@@ -1,0 +1,279 @@
+{
+  "updated": "2027-01-02T12:00+00:00",
+  "ticker": {
+    "dax": {
+      "label": "DAX",
+      "value": 26585.1,
+      "unit": "Pkt.",
+      "change_pct": 0.35,
+      "history": [
+        25464.9,
+        25787.0,
+        25939.9,
+        26305.6,
+        26454.6,
+        26493.6,
+        26585.1
+      ]
+    },
+    "nasdaq100": {
+      "label": "Nasdaq 100",
+      "value": 27264.4,
+      "unit": "Pkt.",
+      "change_pct": -1.06,
+      "history": [
+        27528.3,
+        27865.0,
+        28003.5,
+        27924.6,
+        27755.8,
+        27555.2,
+        27264.4
+      ]
+    },
+    "sp500": {
+      "label": "S&P 500",
+      "value": 7265.6,
+      "unit": "Pkt.",
+      "change_pct": -0.9,
+      "history": [
+        7318.1,
+        7378.4,
+        7430.9,
+        7419.0,
+        7393.4,
+        7331.4,
+        7265.6
+      ]
+    },
+    "brent": {
+      "label": "Brent-Öl",
+      "value": 90.3,
+      "unit": "$",
+      "change_pct": 3.79,
+      "history": [
+        93.9,
+        90.7,
+        90.8,
+        90.2,
+        89.4,
+        87.0,
+        90.3
+      ]
+    },
+    "gold": {
+      "label": "Gold",
+      "value": 3596.7,
+      "unit": "$",
+      "change_pct": 1.79,
+      "history": [
+        3607.3,
+        3618.6,
+        3646.7,
+        3603.1,
+        3564.2,
+        3533.6,
+        3596.7
+      ]
+    },
+    "eurusd": {
+      "label": "EUR/USD",
+      "value": 1.0597,
+      "unit": "",
+      "change_pct": -0.3,
+      "history": [
+        1.0703,
+        1.0675,
+        1.0698,
+        1.0676,
+        1.0629,
+        1.0597
+      ]
+    },
+    "fed_rate": {
+      "label": "Fed-Leitzins",
+      "value": "3,50–3,75",
+      "unit": "%",
+      "change_pct": 0,
+      "history": null
+    },
+    "ecb_rate": {
+      "label": "EZB-Leitzins",
+      "value": "2,40",
+      "unit": "%",
+      "change_pct": 0,
+      "history": null
+    }
+  },
+  "ticker_relevant": [
+    "brent"
+  ],
+  "hero": {
+    "eyebrow": "TOP-MELDUNG",
+    "title": "Neue Angriffe gegen Iran - Bundesregierung sehr besorgt",
+    "text": "Nach den Angriffen der USA und Israels auf den Iran zeigt sich die Bundesregierung besorgt. Parteien kritisieren die Eskalation und warnen vor Folgen für Sicherheit und Energiepreise.",
+    "link": "https://www.tagesschau.de/inland/innenpolitik/iran-usa-israel-deutschland-reaktionen-100.html"
+  },
+  "columns": {
+    "de": [
+      {
+        "source": "Tagesschau",
+        "title": "Unwetter im Süden - Schwerer Sturm und Schnee zu Jahresbeginn",
+        "text": "Umgestürzte Bäume, blockierte Straßen, gestörter Bahnverkehr - im Süden Deutschlands stürmte es. Feuerwehr und Polizei rückten zu Hunderten Einsätzen aus.",
+        "link": "https://www.tagesschau.de/wetter/deutschland/unwetter-schnee-sueddeutschland-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Preisdeckel statt \"Tankrabatt\" - Koalitionspolitiker dämpfen Erwartungen",
+        "text": "Der \"Tankrabatt\" ist Geschichte, stattdessen kommt am 6. Januar der Spritpreisdeckel. Aber Koalitionspolitiker warnen schon, Autofahrer sollten sich aber nicht zu viele Hoffnungen machen.",
+        "link": "https://www.tagesschau.de/wirtschaft/verbraucher/spritpreisdeckel-tanken-wirkung-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Neue Führung im US-Kongress - Hakeem Jeffries schreibt Geschichte",
+        "text": "Der neue US-Kongress tritt morgen zusammen - und schreibt gleich Geschichte. Das Repräsentantenhaus wählt Hakeem Jeffries zum Sprecher. Er ist dann einer der mächtigsten US-Politiker - und der erste Schwarze in diesem Amt. Von Carsten Kühntopp.",
+        "link": "https://www.tagesschau.de/ausland/amerika/usa-kongress-jeffries-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Robotersteuer: Sinnvoller Ausgleich oder Innovationsbremse?",
+        "text": "Bundeswirtschaftsministerin Reiche will Deutschland bis 2030 zum führenden KI-Standort machen. Während die Branche auf Wachstum hofft, debattieren Fachleute über eine mögliche Automatisierungs- und Robotersteuer. Von Laura Bisch.",
+        "link": "https://www.tagesschau.de/wirtschaft/unternehmen/robotersteuer-fuer-wider-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Altersarmut bedroht Millionen ältere Menschen in der Türkei",
+        "text": "Mehr als zwei Millionen ältere Menschen in der Türkei sind von Armut oder sozialer Ausgrenzung bedroht. Die Rente reicht oft nicht für die Grundbedürfnisse. Von Gabriele Dunkel und Yasemin Öymen.",
+        "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/tuerkei-altersarmut-inflation-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Livestream: Aktuelle Informationen und Hintergründe zu den Angriffen",
+        "text": "Die USA und Israel haben erneut Iran angegriffen - das Land antwortet mit Gegenangriffen in der ganzen Region. Tagesschau live sendet bei Phoenix aktuelle Informationen, Hintergründe und Analysen.",
+        "link": "https://www.tagesschau.de/tagesschau-live-phoenix-livestream-100.html"
+      }
+    ],
+    "intl": [
+      {
+        "source": "Tagesschau",
+        "title": "Neue Angriffe gegen Iran - Bundesregierung sehr besorgt",
+        "text": "Nach den Angriffen der USA und Israels auf den Iran zeigt sich die Bundesregierung besorgt. Parteien kritisieren die Eskalation und warnen vor Folgen für Sicherheit und Energiepreise.",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/iran-usa-israel-deutschland-reaktionen-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Nahost-Expertin Scheller zu Angriffen auf Iran: \"Keine klaren Ziele formuliert\"",
+        "text": "Was politisch und strategisch mit den neuen Angriffen auf Iran erreicht werden soll, sei völlig unklar, sagt Nahost-Expertin Scheller. Zumal US-Präsident Trump und Israels Premier Eisenkot aus unterschiedlichen Motiven handelten.",
+        "link": "https://www.tagesschau.de/ausland/asien/angriffe-iran-interview-scheller-100.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Iran reagiert mit Gegenschlägen auf Angriffe der USA und Israels",
+        "text": "Der Nahost-Krieg eskaliert erneut: In der Nacht haben die USA und Israel Iran angegriffen, das dortige Regime reagierte mit Gegenschlägen. US-Präsident Trump ist nicht mehr an Verhandlungen interessiert. International gibt es Kritik.",
+        "link": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-130.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Krieg gegen die Ukraine: Waffenruhe endet - Raketenalarm ausgelöst",
+        "text": "Die Feuerpause war brüchig - seit heute Nacht ist die Waffenruhe zwischen Russland und der Ukraine auch offiziell beendet. Die ukrainische Flugabwehr löste umgehend Raketenalarm aus.",
+        "link": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-164.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "Liveblog: ++ Iran meldet 97 Tote durch Angriffe der Nacht ++",
+        "text": "Nach Angaben der iranischen Regierung starben mindestens 97 Menschen durch die Angriffe der USA und Israels. Lufthansa und andere Airlines haben zahlreiche Flüge in die Region annulliert.",
+        "link": "https://www.tagesschau.de/newsticker/liveblog-iran-108.html"
+      },
+      {
+        "source": "Tagesschau",
+        "title": "USA und Israel greifen Iran an",
+        "text": "Die USA und Israel haben Ziele in Iran angegriffen. Aus mehreren Großstädten in dem Land wurden Explosionen gemeldet. Iran reagierte mit Raketenbeschuss auf Israel und Angriffen auf viele andere Länder der Region.",
+        "link": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html"
+      }
+    ],
+    "eu": [
+      {
+        "source": "EU-Kommission",
+        "title": "Statement by President von der Leyen and President Costa on the escalation in the Middle East",
+        "text": "European Commission Statement Brussels, 02 Jan 2027 The dramatic escalation in the Middle East is a threat to peace and stability in the region and in the whole world.\nWe call on all parties to exercise maximum r...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/statement_27_41"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Handels- und Investitionsabkommen zwischen der EU und Indonesien treten in Kraft",
+        "text": "European Commission Pressemitteilung Brussels, 01 Jan 2027 Heute, am 1. Januar 2027, werden das umfassende Wirtschaftspartnerschaftsabkommen (CEPA) und das Investitionsschutzabkommen (IPA) zwischen der EU und Indonesien vorläufig angewandt.",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2912"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Video Message by President von der Leyen on the 20th anniversary of Bulgaria's membership in the European Union",
+        "text": "European Commission Speech Brussels, 30 Dec 2026 “Check against delivery”\n \nDear Bulgarians,\nTwenty years ago, we welcomed Bulgaria back into the European family. On that day in 2007 Bulgaria joined our common...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2908"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Commission marks 20 years of EU membership for Bulgaria and Romania",
+        "text": "European Commission Press release Brussels, 30 Dec 2026 On 1 January 2027 the European Union will celebrate the 20th anniversary of Bulgaria's and Romania's EU membership.",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2913"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Factsheet on the 20th anniversary of Romania's membership in the European Union",
+        "text": "European Commission Factsheet Brussels, 30 Dec 2026   Factsheet on the 20th anniversary of Romania's membership in the European Union Factsheet on the 20th anniversary of Romania's membership in the EU",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2924"
+      },
+      {
+        "source": "EU-Kommission",
+        "title": "Video Message by President von der Leyen on the 20th anniversary of Romania's membership in the European Union",
+        "text": "European Commission Speech Brussels, 30 Dec 2026 “Check against delivery”\n \nDear Romanians,\nTwenty years ago, Romania took its place in our European family. On that day in 2007, you returned to the heart of Eu...",
+        "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2907"
+      }
+    ],
+    "markt": [
+      {
+        "source": "Tagesschau",
+        "title": "Börsenausblick 2027: Gute Wachstumsaussichten - Risiken bleiben",
+        "text": "Wahlen in Frankreich, Iran-Krieg und die Finanzierung von KI : 2027 stehen viele Entscheidungen an, die die Wirtschaft und die Finanzmärkte prägen werden. Turbulenzen sind nicht ausgeschlossen. Von Claudia Wehrle.",
+        "link": "https://www.tagesschau.de/wirtschaft/boerse/jahresausblick-100.html"
+      }
+    ]
+  },
+  "independent": [
+    {
+      "source": "netzpolitik.org",
+      "title": "KW 1: Die Woche, in der wir motiviert ins neue Jahr gehen",
+      "text": "–   : Fraktal, generiert mit MandelBrowser von Tomasz ŚmigielskiDie 53. Kalenderwoche geht zu Ende. Wir haben 14 neue Texte mit insgesamt 103.697 Zeichen veröffentlicht. Willkommen zum netzpolitischen Wochenrückblick.",
+      "link": "https://netzpolitik.org/2027/kw-1-die-woche-in-der-wir-motiviert-ins-neue-jahr-gehen/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Public Domain Day: Eine Reise durchs Europa des zwanzigsten Jahrhunderts",
+      "text": "Ausschnitt eines sowjetischen Propagandaplakats von Alexander Rodtschenko. \"Bücher aus allen Wissensgebieten\" steht darauf geschrieben.    –   Gemeinfrei: Alexander RodtschenkoIm Jahr 2027 werden viele Werke gemeinfrei. Im Leben und Wirken der Künstler:innen und Denker:innen spie",
+      "link": "https://netzpolitik.org/2027/public-domain-day-eine-reise-durchs-europa-des-zwanzigsten-jahrhunderts/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Schulstreiks: Schüler*innen gegen Wehrpflicht",
+      "text": "Der Schüler Valentin sprach auf dem 40. Chaos Communication Congress vom Protest gegen die Wehrpflicht.    –   CC-BY 4.0: 40c3Junge Menschen wehren sich gegen eine mögliche Wehrpflicht. Auf dem 40. Chaos Communication Congress erzählte der 18-jährige Valentin, wie sich Schüler*in",
+      "link": "https://netzpolitik.org/2026/schulstreiks-schuelerinnen-gegen-wehrpflicht/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Spendenaktion: Ihr seid die beste Community der Welt!",
+      "text": "–   : Andreas Rasmussen - UnsplashWir haben unser Spendenziel erreicht! Für uns ist das eine riesengroße Erleichterung und Ansporn zugleich. Wir danken euch von Herzen für eure Unterstützung, euren Zuspruch und das große Vertrauen, das ihr uns entgegenbringt.",
+      "link": "https://netzpolitik.org/2026/spendenaktion-ihr-seid-die-beste-community-der-welt/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Smarte Rauchmelder: So genau kann Vonovia Wohnungen überwachen",
+      "text": "Moderne Rauchmelder erfassen, was in der Wohnung gerade los ist. (Symbolbild)    –   Gemeinfrei-ähnlich freigegeben durch unsplash.com: Tsuyoshi Kozu, Bearbeitung: netzpolitik.orgWas erzählen smarte Rauchmelder über Bewohner*innen von Wohnungen? Eine Feldstudie zeigt: Menschen se",
+      "link": "https://netzpolitik.org/2026/smarte-rauchmelder-so-genau-kann-vonovia-wohnungen-ueberwachen/"
+    },
+    {
+      "source": "netzpolitik.org",
+      "title": "Pick-up-Artists und Tradwives: „Heute kann man als junger Mensch regelrecht in diese Welt hineingezogen werden“",
+      "text": "Expertin für Verschwörungserzählungen: Autorin Katharina Nocun.    –   CC-BY 4.0: Gordon WeltersSie verbreiten queerfeindliche und antifeministische Rollenbilder und erreichen damit ein junges Publikum, das sich selbst nicht als rechts versteht. Im Interview erklärt Autorin Katha",
+      "link": "https://netzpolitik.org/2026/pick-up-artists-und-tradwives-heute-kann-man-als-junger-mensch-regelrecht-in-diese-welt-hineingezogen-werden/"
+    }
+  ]
+}
